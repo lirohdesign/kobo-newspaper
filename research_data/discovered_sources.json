@@ -131,7 +131,7 @@
     ]
   },
   "agents-last-exam.org": {
-    "count": 3,
+    "count": 4,
     "example_links": [
       "https://agents-last-exam.org/"
     ],
@@ -304,7 +304,7 @@
     ]
   },
   "anthropic.com": {
-    "count": 316,
+    "count": 319,
     "example_links": [
       "https://www.anthropic.com/glasswing",
       "https://www.anthropic.com/news/higher-limits-spacex?ref=wheresyoured.at",
@@ -371,7 +371,7 @@
     ]
   },
   "app.dover.com": {
-    "count": 36,
+    "count": 37,
     "example_links": [
       "https://app.dover.com/apply/SemiAnalysis/2a9c8da5-6d59-4ac8-8302-3877345dbce1?rs=55634680"
     ],
@@ -401,7 +401,7 @@
     ]
   },
   "apps.ipcc.ch": {
-    "count": 154,
+    "count": 157,
     "example_links": [
       "https://apps.ipcc.ch/comments/slcf/",
       "https://apps.ipcc.ch/comments/ar7wg1/register.php?q=fod",
@@ -475,7 +475,7 @@
     ]
   },
   "arcverex.io": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://arcverex.io/"
     ],
@@ -495,7 +495,7 @@
     ]
   },
   "ariadata.ai": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://ariadata.ai/"
     ],
@@ -505,7 +505,7 @@
     ]
   },
   "arithmeticlabs.ai": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://arithmeticlabs.ai/"
     ],
@@ -515,7 +515,7 @@
     ]
   },
   "artificialanalysis.ai": {
-    "count": 101,
+    "count": 104,
     "example_links": [
       "https://artificialanalysis.ai/",
       "https://artificialanalysis.ai/#price-and-cost",
@@ -537,7 +537,7 @@
     ]
   },
   "arxiv.org": {
-    "count": 378,
+    "count": 381,
     "example_links": [
       "https://arxiv.org/abs/2604.15464v1",
       "https://arxiv.org/abs/2406.05590",
@@ -552,7 +552,7 @@
     ]
   },
   "asml.com": {
-    "count": 45,
+    "count": 46,
     "example_links": [
       "https://www.asml.com/en/news/press-releases/2026/tsmc-and-asml-announce-industry-transition-to-large-format-photomasks-for-high-na-euv"
     ],
@@ -592,7 +592,7 @@
     ]
   },
   "awsdocs-neuron.readthedocs-hosted.com": {
-    "count": 1,
+    "count": 2,
     "example_links": [
       "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/nki/api/generated/nki.isa.dma_copy.html"
     ],
@@ -699,7 +699,7 @@
     ]
   },
   "beautifulmachines.ai": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://www.beautifulmachines.ai/"
     ],
@@ -709,7 +709,7 @@
     ]
   },
   "benchmarks.bio": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://benchmarks.bio/"
     ],
@@ -862,7 +862,7 @@
     ]
   },
   "boundless.network": {
-    "count": 3,
+    "count": 4,
     "example_links": [
       "https://boundless.network/defensive-access/cybersecurity"
     ],
@@ -1122,7 +1122,7 @@
     ]
   },
   "chakra.dev": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://www.chakra.dev/"
     ],
@@ -1132,7 +1132,7 @@
     ]
   },
   "chatgpt.com": {
-    "count": 55,
+    "count": 56,
     "example_links": [
       "https://chatgpt.com/pricing/"
     ],
@@ -1325,7 +1325,7 @@
     ]
   },
   "cookpolitical.com": {
-    "count": 27,
+    "count": 28,
     "example_links": [
       "https://www.cookpolitical.com/ratings/governor-race-ratings"
     ],
@@ -1378,7 +1378,7 @@
     ]
   },
   "creativecommons.org": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://creativecommons.org/licenses/by/4.0/"
     ],
@@ -1486,7 +1486,7 @@
     ]
   },
   "datacenterdynamics.com": {
-    "count": 42,
+    "count": 43,
     "example_links": [
       "https://www.datacenterdynamics.com/en/news/south-korea-announces-919bn-investment-into-three-mega-projects-plans-to-build-184gw-worth-of-data-centers-by-2035/",
       "https://www.datacenterdynamics.com/en/news/microsoft-breaks-ground-on-1bn-data-center-in-wisconsin/?ref=wheresyoured.at",
@@ -1509,7 +1509,7 @@
     ]
   },
   "datacurve.ai": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://datacurve.ai/"
     ],
@@ -1539,7 +1539,7 @@
     ]
   },
   "deepep-ascend": {
-    "count": 39,
+    "count": 40,
     "example_links": [
       "http://deepep-ascend"
     ],
@@ -1549,7 +1549,7 @@
     ]
   },
   "deepmind.google": {
-    "count": 36,
+    "count": 37,
     "example_links": [
       "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/",
       "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/"
@@ -1664,7 +1664,7 @@
     ]
   },
   "diode.computer": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://www.diode.computer/"
     ],
@@ -1734,7 +1734,7 @@
     ]
   },
   "docs.nvidia.com": {
-    "count": 161,
+    "count": 163,
     "example_links": [
       "https://docs.nvidia.com/aiperf/benchmark-modes/trace-replay-with-mooncake-traces",
       "https://docs.nvidia.com/dsx/maxlps/overview",
@@ -1776,7 +1776,7 @@
     ]
   },
   "doi.org": {
-    "count": 188,
+    "count": 191,
     "example_links": [
       "https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185208",
       "https://doi.org/10.1093/nsr/nwag204",
@@ -1828,7 +1828,7 @@
     ]
   },
   "dropbox.com": {
-    "count": 36,
+    "count": 37,
     "example_links": [
       "https://www.dropbox.com/scl/fi/usg5aj146gcc8qqtgw3if/Watch-CNBCs-full-interview-with-Elevation-Partners-Roger-McNamee.mp4?rlkey=sfm3nz29n2nce6hlzs9oubmyu&dl=0&ref=wheresyoured.at",
       "https://www.dropbox.com/scl/fi/jxzdvicaw8f4wxusnzj96/partcl-hrt-proxy.tar.gz?rlkey=m66lfw8nhgtzf2jmxxq7qrh33&st=oh5iwsh3&dl=0"
@@ -1840,7 +1840,7 @@
     ]
   },
   "dwarkesh.com": {
-    "count": 83,
+    "count": 84,
     "example_links": [
       "https://www.dwarkesh.com/p/openai-huggingface?utm_campaign=posts-open-in-app&triedRedirect=true",
       "https://www.dwarkesh.com/p/satya-nadella-2",
@@ -2054,7 +2054,7 @@
     ]
   },
   "emulated.so": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://emulated.so/"
     ],
@@ -2119,7 +2119,7 @@
     ]
   },
   "ergodex.ai": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://ergodex.ai/"
     ],
@@ -2195,7 +2195,7 @@
     ]
   },
   "extrapolate-ai.com": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://extrapolate-ai.com/"
     ],
@@ -2366,7 +2366,7 @@
     ]
   },
   "fireworks": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "http://fireworks/"
     ],
@@ -2406,7 +2406,7 @@
     ]
   },
   "fleetai.com": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://www.fleetai.com/"
     ],
@@ -2612,7 +2612,7 @@
     ]
   },
   "gdpx.semianalysis.com": {
-    "count": 29,
+    "count": 31,
     "example_links": [
       "https://gdpx.semianalysis.com/"
     ],
@@ -2662,7 +2662,7 @@
     ]
   },
   "gitcode.com": {
-    "count": 39,
+    "count": 40,
     "example_links": [
       "https://gitcode.com/cann/ops-math/blob/master/conversion/tensor_move/op_api/tensor_move.cpp#L81"
     ],
@@ -2672,7 +2672,7 @@
     ]
   },
   "github.com": {
-    "count": 483,
+    "count": 489,
     "example_links": [
       "https://github.com/vllm-project/tpu-inference/blob/a32e183a676cf428cb1cea953f58fdd616accb3e/tpu_inference/models/vllm/vllm_model_wrapper.py#L171-L348",
       "https://github.com/SemiAnalysisAI/clustermax",
@@ -2860,7 +2860,7 @@
     ]
   },
   "hinoki.security": {
-    "count": 3,
+    "count": 4,
     "example_links": [
       "https://hinoki.security/?gad_source=1&gad_campaignid=24535032175&gbraid=0AAAABFOq41TADi_7JreqwUpxSLhHbE9Iz&gclid=CjwKCAiAq5rYBhB-EiwAhj1RdnZBiu9m1Y4G9e8fW29pXIB4ufkRMQdcUUnbm-9XJ3ic3UCMv9bHShoCLMsQAvD_BwE"
     ],
@@ -2951,7 +2951,7 @@
     ]
   },
   "huggingface.co": {
-    "count": 144,
+    "count": 146,
     "example_links": [
       "https://huggingface.co/Motif-Technologies/Motif-2.6B",
       "https://huggingface.co/blog/security-incident-july-2026",
@@ -3096,7 +3096,7 @@
     ]
   },
   "inferact.ai": {
-    "count": 23,
+    "count": 24,
     "example_links": [
       "https://inferact.ai/blog/tpu-megakernels"
     ],
@@ -3126,7 +3126,7 @@
     ]
   },
   "inferencex.semianalysis.com": {
-    "count": 387,
+    "count": 390,
     "example_links": [
       "https://inferencex.semianalysis.com/",
       "https://inferencex.semianalysis.com",
@@ -3318,7 +3318,7 @@
     ]
   },
   "iopscience.iop.org": {
-    "count": 45,
+    "count": 46,
     "example_links": [
       "https://iopscience.iop.org/article/10.1149/2162-8777/ac7662"
     ],
@@ -3683,7 +3683,7 @@
     ]
   },
   "latch.bio": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://latch.bio/"
     ],
@@ -3766,7 +3766,7 @@
     ]
   },
   "livingcontextai.com": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://livingcontextai.com/#data-partnerships"
     ],
@@ -3776,7 +3776,7 @@
     ]
   },
   "llm-d.ai": {
-    "count": 23,
+    "count": 24,
     "example_links": [
       "https://llm-d.ai/blog/deploy-kimi-k3-1-pro-with-llm-d"
     ],
@@ -3786,7 +3786,7 @@
     ]
   },
   "lmsys.org": {
-    "count": 150,
+    "count": 152,
     "example_links": [
       "https://www.lmsys.org/blog/2026-08-11-unified-radix-cache",
       "https://www.lmsys.org/blog/2026-04-10-sglang-hisparse",
@@ -3925,7 +3925,7 @@
     ]
   },
   "media.x.ai": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf"
     ],
@@ -4029,7 +4029,7 @@
     ]
   },
   "modal.com": {
-    "count": 29,
+    "count": 31,
     "example_links": [
       "https://modal.com/",
       "https://modal.com/products/inference"
@@ -4110,7 +4110,7 @@
     ]
   },
   "mp.weixin.qq.com": {
-    "count": 52,
+    "count": 53,
     "example_links": [
       "https://mp.weixin.qq.com/s/zk0KxuLzhmMJ4LPYW_OHMA"
     ],
@@ -4130,7 +4130,7 @@
     ]
   },
   "mthreads.com": {
-    "count": 64,
+    "count": 65,
     "example_links": [
       "https://www.mthreads.com/news/341"
     ],
@@ -4140,7 +4140,7 @@
     ]
   },
   "multistate.us": {
-    "count": 49,
+    "count": 50,
     "example_links": [
       "https://www.multistate.us/insider/2026/6/22/state-data-center-policy-shifts-as-governors-impose-new-restrictions?ref=wheresyoured.at",
       "https://www.multistate.us/elections/governors"
@@ -4183,7 +4183,7 @@
     ]
   },
   "nature.com": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://www.nature.com/articles/s41560-019-0356-8"
     ],
@@ -4566,7 +4566,7 @@
     ]
   },
   "nvidianews.nvidia.com": {
-    "count": 192,
+    "count": 193,
     "example_links": [
       "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital",
       "https://nvidianews.nvidia.com/news/nvidia-introduces-new-family-of-bluefield-dpus-to-bring-breakthrough-networking-storage-and-security-performance-to-every-data-center",
@@ -4589,7 +4589,7 @@
     ]
   },
   "nytimes.com": {
-    "count": 268,
+    "count": 270,
     "example_links": [
       "https://www.nytimes.com/2020/12/22/us/politics/trump-pardons.html?ref=wheresyoured.at",
       "https://www.nytimes.com/2026/06/25/technology/openai-ipo-artificial-intelligence.html?ref=wheresyoured.at",
@@ -4646,7 +4646,7 @@
     ]
   },
   "openai.com": {
-    "count": 327,
+    "count": 330,
     "example_links": [
       "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
       "https://openai.com/daybreak/",
@@ -4823,7 +4823,7 @@
     ]
   },
   "periodic.com": {
-    "count": 3,
+    "count": 4,
     "example_links": [
       "https://periodic.com/news/building-labs-that-learn"
     ],
@@ -4977,7 +4977,7 @@
     ]
   },
   "preferencemodel.com": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://preferencemodel.com/blog/terminal-bench-4-is-saturated/"
     ],
@@ -5162,7 +5162,7 @@
     ]
   },
   "qwen.ai": {
-    "count": 39,
+    "count": 40,
     "example_links": [
       "https://qwen.ai/blog?id=qwen3.8-flash-next"
     ],
@@ -5294,7 +5294,7 @@
     ]
   },
   "reuters.com": {
-    "count": 467,
+    "count": 469,
     "example_links": [
       "https://www.reuters.com/business/finance/anthropics-mythos-sends-us-banks-rushing-plug-cyber-holes-2026-05-12/",
       "https://www.reuters.com/technology/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says-2026-08-31/?ref=wheresyoured.at",
@@ -5466,7 +5466,7 @@
     ]
   },
   "sec.gov": {
-    "count": 150,
+    "count": 152,
     "example_links": [
       "https://www.sec.gov/Archives/edgar/data/1819989/000095010325015073/dp237633_ex9901.htm?ref=wheresyoured.at",
       "https://www.sec.gov/newsroom/press-releases/2022-79?ref=wheresyoured.at",
@@ -5603,7 +5603,7 @@
     ]
   },
   "skill.md": {
-    "count": 36,
+    "count": 37,
     "example_links": [
       "http://skill.md"
     ],
@@ -5685,7 +5685,7 @@
     ]
   },
   "storage.courtlistener.com": {
-    "count": 16,
+    "count": 17,
     "example_links": [
       "https://storage.courtlistener.com/recap/gov.uscourts.nysd.660027/gov.uscourts.nysd.660027.2.0.pdf"
     ],
@@ -5735,7 +5735,7 @@
     ]
   },
   "surgehq.ai": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://surgehq.ai/blog/dayjob"
     ],
@@ -5765,7 +5765,7 @@
     ]
   },
   "swordart-online.net": {
-    "count": 64,
+    "count": 65,
     "example_links": [
       "https://www.swordart-online.net/"
     ],
@@ -5901,7 +5901,7 @@
     ]
   },
   "theguardian.com": {
-    "count": 236,
+    "count": 237,
     "example_links": [
       "https://www.theguardian.com/technology/2026/aug/17/are-microsofts-ai-plans-being-held-back-by-a-shortage-of-chips?ref=wheresyoured.at",
       "https://www.theguardian.com/australia-news/2015/dec/09/australian-mercenary-reportedly-killed-yemen-clashes?ref=wheresyoured.at",
@@ -5928,7 +5928,7 @@
     ]
   },
   "theinformation.com": {
-    "count": 178,
+    "count": 179,
     "example_links": [
       "https://www.theinformation.com/articles/openai-boost-revenue-forecasts-predicts-112-billion-cash-burn-2030?rc=kz8jh3&ref=wheresyoured.at",
       "https://www.theinformation.com/articles/inside-cognitions-booming-growth-high-cash-burn?utm_campaign=Editorial&utm_content=Article&utm_medium=organic_social&utm_source=threads%2Ctwitter&rc=kz8jh3",
@@ -5942,7 +5942,7 @@
     ]
   },
   "thelec.net": {
-    "count": 45,
+    "count": 46,
     "example_links": [
       "https://www.thelec.net/news/articleView.html?idxno=5864"
     ],
@@ -6003,7 +6003,7 @@
     ]
   },
   "thirdmomentresearch.com": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://thirdmomentresearch.com/"
     ],
@@ -6013,7 +6013,7 @@
     ]
   },
   "tiktok.com": {
-    "count": 47,
+    "count": 48,
     "example_links": [
       "https://www.tiktok.com/@moreperfectunion/video/7667664611084078350?ref=wheresyoured.at",
       "https://www.tiktok.com/@kmosbruckergarza/video/7698926071902637342"
@@ -6076,7 +6076,7 @@
     ]
   },
   "tokenomics.semianalysis.com": {
-    "count": 108,
+    "count": 109,
     "example_links": [
       "https://tokenomics.semianalysis.com/openai/financials",
       "https://tokenomics.semianalysis.com/subscriptions"
@@ -6140,7 +6140,7 @@
     ]
   },
   "tridao.me": {
-    "count": 1,
+    "count": 2,
     "example_links": [
       "https://tridao.me/blog/2026/flash4/#feeds-and-speeds"
     ],
@@ -6281,7 +6281,7 @@
     ]
   },
   "valenceforge.com": {
-    "count": 26,
+    "count": 27,
     "example_links": [
       "https://valenceforge.com/"
     ],
@@ -6375,7 +6375,7 @@
     ]
   },
   "w.media": {
-    "count": 27,
+    "count": 28,
     "example_links": [
       "https://w.media/airtrunk-proposes-aud-3-7bn-nsw-data-centre-with-aud-37m-community-offer/"
     ],
@@ -6441,7 +6441,7 @@
     ]
   },
   "weather.gov": {
-    "count": 59,
+    "count": 60,
     "example_links": [
       "https://www.weather.gov/iwx/03062026_LowerMichiganTornadoes"
     ],
@@ -6594,7 +6594,7 @@
     ]
   },
   "z.ai": {
-    "count": 90,
+    "count": 92,
     "example_links": [
       "https://z.ai/blog/glm-5.2",
       "http://z.ai",
