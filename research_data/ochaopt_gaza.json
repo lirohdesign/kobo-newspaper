@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Reported impact snapshot | Gaza Strip (2 December 2026)",
+      "link": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-december-2026",
+      "date": "2026-12-02",
+      "summary": "Figures in the PDF: https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_December_2026.pdf. Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
+    },
+    {
       "title": "Humanitarian Situation Report | 26 November 2026",
       "link": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
       "date": "2026-11-26",
@@ -25,18 +31,12 @@
       "link": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026",
       "date": "2026-11-13",
       "summary": "Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
-    },
-    {
-      "title": "Humanitarian Situation Report: Heavy Rains in the Gaza Strip | 8 November 2026",
-      "link": "https://www.ochaopt.org/content/humanitarian-situation-report-heavy-rains-gaza-strip-8-november-2026",
-      "date": "2026-11-08",
-      "summary": "Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
     }
   ],
   "label": "OCHA oPt \u2014 Gaza reported impact snapshots and situation reports",
   "area": "conflict",
   "site_url": "https://www.ochaopt.org/publications",
   "cadence": "weekly",
-  "fetched_at": "2026-12-02T16:56:15.475145+00:00",
+  "fetched_at": "2026-12-04T10:44:18.471651+00:00",
   "description_unreliable": false
 }

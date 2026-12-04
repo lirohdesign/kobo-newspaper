@@ -3,10 +3,22 @@
   "status": "ok",
   "items": [
     {
+      "title": "Reviewing the Harvest Fuel Relief Payments",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/reviewing-the-harvest-fuel-relief-payments.html",
+      "date": "Fri, 04 Dec 2026 04:37:45 +0000",
+      "summary": "This week USDA announced payment rates for a Harvest Fuel Relief (HFR) program (USDA, November 30, 2026; Farm Policy News, December 1, 2026). The payments were justified based on the\u2026"
+    },
+    {
+      "title": "Farm Agility and Producer Sentiment",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/farm-agility-and-producer-sentiment.html",
+      "date": "Thu, 03 Dec 2026 02:43:46 +0000",
+      "summary": "Building farm resilience requires both the ability to withstand market shocks and the ability to adapt to changing market conditions. This article focuses on the second strategy: farm agility. Agility corresponds to a farm\u2019s ability to spot and exploit market changes in a timely manner. Farms that\u2026"
+    },
+    {
       "title": "Yields Used for ARC-IC",
       "link": "https://farmdocdaily.illinois.edu/2026/12/yields-used-for-arc-ic.html",
       "date": "Wed, 02 Dec 2026 01:47:21 +0000",
-      "summary": "Farmers considering Agriculture Risk Coverage at the individual level (ARC-IC) for 2026 will need farm yields to establish benchmark revenue and calculate actual revenue. Previous farmdoc daily articles discuss situations\u2026"
+      "summary": "Farmers considering ARC-IC for 2026 will need farm yields to establish benchmark revenue and calculate actual revenue. This article addresses common yield certification questions, including missing records, operator changes, seed corn, organic, irrigated and non-irrigated practices and prevented\u2026"
     },
     {
       "title": "Season\u2019s Eatings: Holiday Meals and Food Price Concerns",
@@ -49,24 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/11/the-split-personality-of-2026-us-corn-yield-estimates.html",
       "date": "Fri, 13 Nov 2026 00:07:40 +0000",
       "summary": "This crop year, market observers have a heightened cynicism about the veracity of US national average corn yield estimates after data processing errors led to the release of an erroneous\u2026"
-    },
-    {
-      "title": "Rewriting the RFS Playbook: The Coming Battle over the 2027 Biomass-Based Diesel RVOs",
-      "link": "https://farmdocdaily.illinois.edu/2026/11/rewriting-the-rfs-playbook-the-coming-battle-over-the-2027-biomass-based-diesel-rvos.html",
-      "date": "Thu, 12 Nov 2026 02:20:20 +0000",
-      "summary": "The battle over the 2027 Renewable Fuel Standard (RFS) volumes has begun. Earlier this week, Louisiana Governor Jeff Landry and Alabama Governor Kay Ivey asked EPA Administrator Lee Zeldin for\u2026"
-    },
-    {
-      "title": "The 2026 ARC/PLC Decision: Who Should Consider ARC-IC?",
-      "link": "https://farmdocdaily.illinois.edu/2026/11/the-2026-arc-plc-decision-who-should-consider-arc-ic.html",
-      "date": "Wed, 11 Nov 2026 02:28:38 +0000",
-      "summary": "The December 11th deadline for the 2026 crop year ARC/PLC enrollment is approaching. Because the deadline is later than usual, most farmers have harvested their crops. Knowing individual farm yields\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-02T16:55:39.537011+00:00",
+  "fetched_at": "2026-12-04T10:43:50.045009+00:00",
   "description_unreliable": false
 }
