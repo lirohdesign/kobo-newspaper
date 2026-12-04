@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Reviewing the Harvest Fuel Relief Payments",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/reviewing-the-harvest-fuel-relief-payments.html",
+      "date": "Fri, 04 Dec 2026 04:37:45 +0000",
+      "summary": "This week USDA announced payment rates for a Harvest Fuel Relief (HFR) program (USDA, November 30, 2026; Farm Policy News, December 1, 2026). The payments were justified based on the\u2026"
+    },
+    {
       "title": "Farm Agility and Producer Sentiment",
       "link": "https://farmdocdaily.illinois.edu/2026/12/farm-agility-and-producer-sentiment.html",
       "date": "Thu, 03 Dec 2026 02:43:46 +0000",
@@ -55,18 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/11/the-split-personality-of-2026-us-corn-yield-estimates.html",
       "date": "Fri, 13 Nov 2026 00:07:40 +0000",
       "summary": "This crop year, market observers have a heightened cynicism about the veracity of US national average corn yield estimates after data processing errors led to the release of an erroneous\u2026"
-    },
-    {
-      "title": "Rewriting the RFS Playbook: The Coming Battle over the 2027 Biomass-Based Diesel RVOs",
-      "link": "https://farmdocdaily.illinois.edu/2026/11/rewriting-the-rfs-playbook-the-coming-battle-over-the-2027-biomass-based-diesel-rvos.html",
-      "date": "Thu, 12 Nov 2026 02:20:20 +0000",
-      "summary": "The battle over the 2027 Renewable Fuel Standard (RFS) volumes has begun. Earlier this week, Louisiana Governor Jeff Landry and Alabama Governor Kay Ivey asked EPA Administrator Lee Zeldin for\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-03T21:04:28.304238+00:00",
+  "fetched_at": "2026-12-04T10:43:50.045009+00:00",
   "description_unreliable": false
 }

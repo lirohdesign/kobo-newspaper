@@ -1,11 +1,18 @@
 {
   "id": "iranhr_executions",
-  "status": "empty",
-  "items": [],
+  "status": "ok",
+  "items": [
+    {
+      "title": "At Least 50 Executed in November; 747 Executions Recorded in 2026",
+      "link": "http://iranhr.net/en/articles/9235/",
+      "date": "2026-12-04T10:17:34Z",
+      "summary": "At least 50 people were executed in November 2026, including 41 for murder, six for security-related charges, two for drug-related offences and one for rape."
+    }
+  ],
   "label": "Iran Human Rights (IHRNGO) \u2014 monthly execution counts",
   "area": "conflict",
   "site_url": "https://iranhr.net/en/",
   "cadence": "monthly",
-  "fetched_at": "2026-12-03T21:06:14.782550+00:00",
+  "fetched_at": "2026-12-04T10:44:18.788690+00:00",
   "description_unreliable": false
 }
