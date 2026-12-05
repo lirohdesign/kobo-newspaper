@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+      "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "date": "Fri, 04 Dec 2026 22:19:30 GMT",
+      "summary": "During every technological revolution there is a point where the government wakes up and starts to pay attention. For AI, we have now reached that point. Silicon Valley and Washington DC are going to become closer, and it\u2019s time to see if the two are going to get along or clash. The sovereignty\u2026"
+    },
+    {
       "title": "The Everything Store Now Sells Annapurna Silicon",
       "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
       "date": "Fri, 04 Dec 2026 04:01:50 GMT",
@@ -85,18 +91,12 @@
       "link": "https://newsletter.semianalysis.com/p/asml-is-building-a-hybrid-bonding",
       "date": "Thu, 15 Oct 2026 19:27:20 GMT",
       "summary": "ASML has not announced anything yet, but its patent filings, a news report and its own roadmap all suggest so. We believe it will start with a die-to-wafer (D2W) hybrid bonding (HB) tool. This is harder to build than wafer-to-wafer but is where ASML could gain an edge. We see the move as a natural\u2026"
-    },
-    {
-      "title": "Beijing Will Not Pace the Frontier: China\u2019s Speed-First AI Safety Regime",
-      "link": "https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier",
-      "date": "Thu, 08 Oct 2026 17:46:05 GMT",
-      "summary": "AI safety is on fire. On 12 September 2026, Dario Amodei published an essay arguing that frontier labs must deliberately slow the pace at which they improve model capabilities. China was central to his geopolitical argument: export controls and tighter security could preserve America\u2019s lead,\u2026"
     }
   ],
   "label": "SemiAnalysis",
   "area": "ai_market",
   "site_url": "https://semianalysis.com/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-04T10:43:49.725736+00:00",
+  "fetched_at": "2026-12-05T02:58:24.372718+00:00",
   "description_unreliable": false
 }
