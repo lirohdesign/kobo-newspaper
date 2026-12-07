@@ -3,9 +3,9 @@
   "status": "ok",
   "items": [
     {
-      "title": "OFAC SDN list by program \u2014 2026-12-06",
-      "link": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists#snapshot-2026-12-06",
-      "date": "2026-12-06",
+      "title": "OFAC SDN list by program \u2014 2026-12-07",
+      "link": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists#snapshot-2026-12-07",
+      "date": "2026-12-07",
       "summary": "19630 entries on the SDN list (file last modified 2026-12-02). Russia/Ukraine: 6733, Iran: 4128, SDGT: 3372. SDGT is counter-terrorism and not Gaza-specific."
     }
   ],
@@ -13,6 +13,6 @@
   "area": "conflict",
   "site_url": "https://ofac.treasury.gov/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-06T02:31:30.944729+00:00",
+  "fetched_at": "2026-12-07T02:44:51.305196+00:00",
   "description_unreliable": false
 }
