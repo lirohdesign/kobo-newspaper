@@ -6,13 +6,13 @@
       "title": "FEC money by entity \u2014 2026 cycle through 2026-11-30",
       "link": "https://www.fec.gov/data/spending-bythenumbers/#through-2026-11-30",
       "date": "2026-11-30",
-      "summary": "2026 cycle through 2026-11-30: PACs raised $13.91B and spent $7.06B; parties raised $2.17B; candidates raised $3.49B."
+      "summary": "2026 cycle through 2026-11-30: PACs raised $13.92B and spent $7.07B; parties raised $2.17B; candidates raised $3.49B."
     }
   ],
   "label": "FEC \u2014 money by entity type, current cycle",
   "area": "visibility",
   "site_url": "https://www.fec.gov/data/",
   "cadence": "monthly",
-  "fetched_at": "2026-12-07T02:44:58.019996+00:00",
+  "fetched_at": "2026-12-08T07:12:04.247261+00:00",
   "description_unreliable": false
 }
