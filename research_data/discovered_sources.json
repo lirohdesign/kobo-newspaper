@@ -24,7 +24,7 @@
     ]
   },
   "aboutamazon.com": {
-    "count": 11,
+    "count": 12,
     "example_links": [
       "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster?ref=wheresyoured.at",
       "https://www.aboutamazon.com/news/company-news/andy-jassy-peter-desantis-amazon-leadership-update"
@@ -133,7 +133,7 @@
     ]
   },
   "agents-last-exam.org": {
-    "count": 11,
+    "count": 12,
     "example_links": [
       "https://agents-last-exam.org/"
     ],
@@ -306,7 +306,7 @@
     ]
   },
   "anthropic.com": {
-    "count": 356,
+    "count": 359,
     "example_links": [
       "https://www.anthropic.com/glasswing",
       "https://www.anthropic.com/news/higher-limits-spacex?ref=wheresyoured.at",
@@ -373,7 +373,7 @@
     ]
   },
   "app.dover.com": {
-    "count": 44,
+    "count": 45,
     "example_links": [
       "https://app.dover.com/apply/SemiAnalysis/2a9c8da5-6d59-4ac8-8302-3877345dbce1?rs=55634680"
     ],
@@ -403,7 +403,7 @@
     ]
   },
   "apps.ipcc.ch": {
-    "count": 178,
+    "count": 181,
     "example_links": [
       "https://apps.ipcc.ch/comments/slcf/",
       "https://apps.ipcc.ch/comments/ar7wg1/register.php?q=fod",
@@ -477,7 +477,7 @@
     ]
   },
   "arcverex.io": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://arcverex.io/"
     ],
@@ -497,7 +497,7 @@
     ]
   },
   "ariadata.ai": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://ariadata.ai/"
     ],
@@ -507,7 +507,7 @@
     ]
   },
   "arithmeticlabs.ai": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://arithmeticlabs.ai/"
     ],
@@ -517,7 +517,7 @@
     ]
   },
   "artificialanalysis.ai": {
-    "count": 122,
+    "count": 124,
     "example_links": [
       "https://artificialanalysis.ai/",
       "https://artificialanalysis.ai/#price-and-cost",
@@ -539,7 +539,7 @@
     ]
   },
   "arxiv.org": {
-    "count": 404,
+    "count": 406,
     "example_links": [
       "https://arxiv.org/abs/2604.15464v1",
       "https://arxiv.org/abs/2406.05590",
@@ -554,7 +554,7 @@
     ]
   },
   "asml.com": {
-    "count": 53,
+    "count": 54,
     "example_links": [
       "https://www.asml.com/en/news/press-releases/2026/tsmc-and-asml-announce-industry-transition-to-large-format-photomasks-for-high-na-euv"
     ],
@@ -584,7 +584,7 @@
     ]
   },
   "atlascloud.ai": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment"
     ],
@@ -604,7 +604,7 @@
     ]
   },
   "awsdocs-neuron.readthedocs-hosted.com": {
-    "count": 9,
+    "count": 10,
     "example_links": [
       "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/nki/api/generated/nki.isa.dma_copy.html"
     ],
@@ -711,7 +711,7 @@
     ]
   },
   "beautifulmachines.ai": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://www.beautifulmachines.ai/"
     ],
@@ -721,7 +721,7 @@
     ]
   },
   "benchmarks.bio": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://benchmarks.bio/"
     ],
@@ -814,7 +814,7 @@
     ]
   },
   "blog.railway.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://blog.railway.com/p/incident-report-october-security-incident"
     ],
@@ -884,7 +884,7 @@
     ]
   },
   "boundless.network": {
-    "count": 11,
+    "count": 12,
     "example_links": [
       "https://boundless.network/defensive-access/cybersecurity"
     ],
@@ -1069,7 +1069,7 @@
     ]
   },
   "cbsnews.com": {
-    "count": 46,
+    "count": 47,
     "example_links": [
       "https://www.cbsnews.com/news/what-the-metaverse-looks-like/?ref=wheresyoured.at",
       "https://www.cbsnews.com/video/extended-interview-ex-anthropic-researcher-jacob-coxon-who-warns-ai-could-threaten-humanity/?ref=wheresyoured.at",
@@ -1146,7 +1146,7 @@
     ]
   },
   "chakra.dev": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://www.chakra.dev/"
     ],
@@ -1176,7 +1176,7 @@
     ]
   },
   "cirg.org": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "http://cirg.org/"
     ],
@@ -1359,7 +1359,7 @@
     ]
   },
   "cookpolitical.com": {
-    "count": 35,
+    "count": 36,
     "example_links": [
       "https://www.cookpolitical.com/ratings/governor-race-ratings"
     ],
@@ -1412,7 +1412,7 @@
     ]
   },
   "creativecommons.org": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://creativecommons.org/licenses/by/4.0/"
     ],
@@ -1442,7 +1442,7 @@
     ]
   },
   "crowdstrike.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.crowdstrike.com/en-us/blog/obstacles-to-weaponizing-php2shell-likely-constrain-exploitation/"
     ],
@@ -1486,7 +1486,7 @@
     ]
   },
   "cursor.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://cursor.com/blog/security-incident-update"
     ],
@@ -1540,7 +1540,7 @@
     ]
   },
   "datacenterdynamics.com": {
-    "count": 50,
+    "count": 51,
     "example_links": [
       "https://www.datacenterdynamics.com/en/news/south-korea-announces-919bn-investment-into-three-mega-projects-plans-to-build-184gw-worth-of-data-centers-by-2035/",
       "https://www.datacenterdynamics.com/en/news/microsoft-breaks-ground-on-1bn-data-center-in-wisconsin/?ref=wheresyoured.at",
@@ -1563,7 +1563,7 @@
     ]
   },
   "datacurve.ai": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://datacurve.ai/"
     ],
@@ -1593,7 +1593,7 @@
     ]
   },
   "deepep-ascend": {
-    "count": 47,
+    "count": 48,
     "example_links": [
       "http://deepep-ascend"
     ],
@@ -1603,7 +1603,7 @@
     ]
   },
   "deepmind.google": {
-    "count": 48,
+    "count": 49,
     "example_links": [
       "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/",
       "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/"
@@ -1625,7 +1625,7 @@
     ]
   },
   "delcode.delaware.gov": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://delcode.delaware.gov/title8/c001/sc15/"
     ],
@@ -1728,7 +1728,7 @@
     ]
   },
   "diode.computer": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://www.diode.computer/"
     ],
@@ -1798,7 +1798,7 @@
     ]
   },
   "docs.nvidia.com": {
-    "count": 177,
+    "count": 179,
     "example_links": [
       "https://docs.nvidia.com/aiperf/benchmark-modes/trace-replay-with-mooncake-traces",
       "https://docs.nvidia.com/dsx/maxlps/overview",
@@ -1840,7 +1840,7 @@
     ]
   },
   "doi.org": {
-    "count": 210,
+    "count": 212,
     "example_links": [
       "https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185208",
       "https://doi.org/10.1093/nsr/nwag204",
@@ -1882,7 +1882,7 @@
     ]
   },
   "dragos.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.dragos.com/"
     ],
@@ -1902,7 +1902,7 @@
     ]
   },
   "dropbox.com": {
-    "count": 44,
+    "count": 45,
     "example_links": [
       "https://www.dropbox.com/scl/fi/usg5aj146gcc8qqtgw3if/Watch-CNBCs-full-interview-with-Elevation-Partners-Roger-McNamee.mp4?rlkey=sfm3nz29n2nce6hlzs9oubmyu&dl=0&ref=wheresyoured.at",
       "https://www.dropbox.com/scl/fi/jxzdvicaw8f4wxusnzj96/partcl-hrt-proxy.tar.gz?rlkey=m66lfw8nhgtzf2jmxxq7qrh33&st=oh5iwsh3&dl=0"
@@ -1914,7 +1914,7 @@
     ]
   },
   "dwarkesh.com": {
-    "count": 91,
+    "count": 92,
     "example_links": [
       "https://www.dwarkesh.com/p/openai-huggingface?utm_campaign=posts-open-in-app&triedRedirect=true",
       "https://www.dwarkesh.com/p/satya-nadella-2",
@@ -2036,7 +2036,7 @@
     ]
   },
   "edition.cnn.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://edition.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down"
     ],
@@ -2138,7 +2138,7 @@
     ]
   },
   "emulated.so": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://emulated.so/"
     ],
@@ -2158,7 +2158,7 @@
     ]
   },
   "en.wikipedia.org": {
-    "count": 179,
+    "count": 180,
     "example_links": [
       "https://en.wikipedia.org/wiki/Coordinated_vulnerability_disclosure",
       "https://en.wikipedia.org/wiki/Thundering_herd_problem",
@@ -2172,7 +2172,7 @@
     ]
   },
   "english.mofcom.gov.cn": {
-    "count": 2,
+    "count": 3,
     "example_links": [
       "https://english.mofcom.gov.cn/Policies/AnnouncementsOrders/art/2025/art_0dd87cbee7b045bf93fabe6ab2faceee.html"
     ],
@@ -2213,7 +2213,7 @@
     ]
   },
   "ergodex.ai": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://ergodex.ai/"
     ],
@@ -2289,7 +2289,7 @@
     ]
   },
   "extrapolate-ai.com": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://extrapolate-ai.com/"
     ],
@@ -2319,7 +2319,7 @@
     ]
   },
   "federalregister.gov": {
-    "count": 72,
+    "count": 73,
     "example_links": [
       "https://www.federalregister.gov/documents/2026/01/15/2026-00677/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
       "https://www.federalregister.gov/documents/2024/07/03/2024-14668/north-american-electric-reliability-corporation-order-approving-extreme-cold-weather-reliability",
@@ -2460,7 +2460,7 @@
     ]
   },
   "fireworks": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "http://fireworks/"
     ],
@@ -2470,7 +2470,7 @@
     ]
   },
   "fireworks.ai": {
-    "count": 23,
+    "count": 24,
     "example_links": [
       "https://fireworks.ai/blog/series-d-announcement",
       "https://fireworks.ai/security/bulletins/october-2026-security-incident"
@@ -2501,7 +2501,7 @@
     ]
   },
   "fleetai.com": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://www.fleetai.com/"
     ],
@@ -2707,7 +2707,7 @@
     ]
   },
   "gdpx.semianalysis.com": {
-    "count": 51,
+    "count": 54,
     "example_links": [
       "https://gdpx.semianalysis.com/",
       "https://gdpx.semianalysis.com/?domain=cybersecurity"
@@ -2758,7 +2758,7 @@
     ]
   },
   "gitcode.com": {
-    "count": 47,
+    "count": 48,
     "example_links": [
       "https://gitcode.com/cann/ops-math/blob/master/conversion/tensor_move/op_api/tensor_move.cpp#L81"
     ],
@@ -2768,7 +2768,7 @@
     ]
   },
   "github.com": {
-    "count": 542,
+    "count": 549,
     "example_links": [
       "https://github.com/vllm-project/tpu-inference/blob/a32e183a676cf428cb1cea953f58fdd616accb3e/tpu_inference/models/vllm/vllm_model_wrapper.py#L171-L348",
       "https://github.com/SemiAnalysisAI/clustermax",
@@ -2811,7 +2811,7 @@
     ]
   },
   "gmicloud.ai": {
-    "count": 59,
+    "count": 60,
     "example_links": [
       "https://www.gmicloud.ai/en/blog/gmi-cloud-brings-taiwans-first-ai-factory",
       "https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter"
@@ -2957,7 +2957,7 @@
     ]
   },
   "helpnetsecurity.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/"
     ],
@@ -2967,7 +2967,7 @@
     ]
   },
   "hinoki.security": {
-    "count": 17,
+    "count": 19,
     "example_links": [
       "https://hinoki.security/?gad_source=1&gad_campaignid=24535032175&gbraid=0AAAABFOq41TADi_7JreqwUpxSLhHbE9Iz&gclid=CjwKCAiAq5rYBhB-EiwAhj1RdnZBiu9m1Y4G9e8fW29pXIB4ufkRMQdcUUnbm-9XJ3ic3UCMv9bHShoCLMsQAvD_BwE",
       "https://hinoki.security/"
@@ -3059,7 +3059,7 @@
     ]
   },
   "huggingface.co": {
-    "count": 160,
+    "count": 162,
     "example_links": [
       "https://huggingface.co/Motif-Technologies/Motif-2.6B",
       "https://huggingface.co/blog/security-incident-july-2026",
@@ -3204,7 +3204,7 @@
     ]
   },
   "inferact.ai": {
-    "count": 31,
+    "count": 32,
     "example_links": [
       "https://inferact.ai/blog/tpu-megakernels"
     ],
@@ -3234,7 +3234,7 @@
     ]
   },
   "inferencex.semianalysis.com": {
-    "count": 407,
+    "count": 410,
     "example_links": [
       "https://inferencex.semianalysis.com/",
       "https://inferencex.semianalysis.com",
@@ -3426,7 +3426,7 @@
     ]
   },
   "iopscience.iop.org": {
-    "count": 53,
+    "count": 54,
     "example_links": [
       "https://iopscience.iop.org/article/10.1149/2162-8777/ac7662"
     ],
@@ -3781,7 +3781,7 @@
     ]
   },
   "labs.boostsecurity.io": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://labs.boostsecurity.io/articles/teampcp-litellm-supply-chain-compromise/"
     ],
@@ -3801,7 +3801,7 @@
     ]
   },
   "latch.bio": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://latch.bio/"
     ],
@@ -3833,7 +3833,7 @@
     ]
   },
   "leginfo.legislature.ca.gov": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.13."
     ],
@@ -3894,7 +3894,7 @@
     ]
   },
   "listingcenter.nasdaq.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://listingcenter.nasdaq.com/rulebook/nasdaq/rules/nasdaq-5200-series"
     ],
@@ -3904,7 +3904,7 @@
     ]
   },
   "livingcontextai.com": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://livingcontextai.com/#data-partnerships"
     ],
@@ -3914,7 +3914,7 @@
     ]
   },
   "llm-d.ai": {
-    "count": 31,
+    "count": 32,
     "example_links": [
       "https://llm-d.ai/blog/deploy-kimi-k3-1-pro-with-llm-d"
     ],
@@ -3924,7 +3924,7 @@
     ]
   },
   "lmsys.org": {
-    "count": 160,
+    "count": 161,
     "example_links": [
       "https://www.lmsys.org/blog/2026-08-11-unified-radix-cache",
       "https://www.lmsys.org/blog/2026-04-10-sglang-hisparse",
@@ -4063,7 +4063,7 @@
     ]
   },
   "media.x.ai": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf"
     ],
@@ -4083,7 +4083,7 @@
     ]
   },
   "metr.org": {
-    "count": 20,
+    "count": 21,
     "example_links": [
       "https://metr.org/time-horizons/",
       "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#setup-and-timeline"
@@ -4118,7 +4118,7 @@
     ]
   },
   "minimax.io": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124"
     ],
@@ -4179,7 +4179,7 @@
     ]
   },
   "modal.com": {
-    "count": 45,
+    "count": 47,
     "example_links": [
       "https://modal.com/",
       "https://modal.com/products/inference"
@@ -4200,7 +4200,7 @@
     ]
   },
   "mofcom.gov.cn": {
-    "count": 2,
+    "count": 3,
     "example_links": [
       "https://www.mofcom.gov.cn/zwgk/zcfb/art/2024/art_3d5e990b43424e60828030f58a547b60.html"
     ],
@@ -4300,7 +4300,7 @@
     ]
   },
   "multistate.us": {
-    "count": 57,
+    "count": 58,
     "example_links": [
       "https://www.multistate.us/insider/2026/6/22/state-data-center-policy-shifts-as-governors-impose-new-restrictions?ref=wheresyoured.at",
       "https://www.multistate.us/elections/governors"
@@ -4343,7 +4343,7 @@
     ]
   },
   "nature.com": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://www.nature.com/articles/s41560-019-0356-8"
     ],
@@ -4522,7 +4522,7 @@
     ]
   },
   "news.skhynix.com": {
-    "count": 2,
+    "count": 3,
     "example_links": [
       "https://news.skhynix.com/en/fact-12/"
     ],
@@ -4652,7 +4652,7 @@
     ]
   },
   "notion.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
     ],
@@ -4672,7 +4672,7 @@
     ]
   },
   "novita.ai": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://novita.ai/blog/minimax-requests-privacy-notice/"
     ],
@@ -4756,7 +4756,7 @@
     ]
   },
   "nvidianews.nvidia.com": {
-    "count": 200,
+    "count": 201,
     "example_links": [
       "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital",
       "https://nvidianews.nvidia.com/news/nvidia-introduces-new-family-of-bluefield-dpus-to-bring-breakthrough-networking-storage-and-security-performance-to-every-data-center",
@@ -4779,7 +4779,7 @@
     ]
   },
   "nytimes.com": {
-    "count": 290,
+    "count": 293,
     "example_links": [
       "https://www.nytimes.com/2020/12/22/us/politics/trump-pardons.html?ref=wheresyoured.at",
       "https://www.nytimes.com/2026/06/25/technology/openai-ipo-artificial-intelligence.html?ref=wheresyoured.at",
@@ -4836,7 +4836,7 @@
     ]
   },
   "openai.com": {
-    "count": 369,
+    "count": 373,
     "example_links": [
       "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
       "https://openai.com/daybreak/",
@@ -4870,7 +4870,7 @@
     ]
   },
   "openrouter.ai": {
-    "count": 10,
+    "count": 11,
     "example_links": [
       "https://openrouter.ai/moonshotai/kimi-k3#providers",
       "https://openrouter.ai/providers"
@@ -4901,7 +4901,7 @@
     ]
   },
   "orca.security": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://orca.security/resources/blog/ruby2shell-ruby-heap-overflow-rce/"
     ],
@@ -4941,7 +4941,7 @@
     ]
   },
   "ox.security": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.ox.security/blog/openssh-authentication-bypass-cve-2026-123158/"
     ],
@@ -5034,7 +5034,7 @@
     ]
   },
   "periodic.com": {
-    "count": 11,
+    "count": 12,
     "example_links": [
       "https://periodic.com/news/building-labs-that-learn"
     ],
@@ -5068,7 +5068,7 @@
     ]
   },
   "phala.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://phala.com/posts/phala-november-preliminary-incident-report"
     ],
@@ -5198,7 +5198,7 @@
     ]
   },
   "preferencemodel.com": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://preferencemodel.com/blog/terminal-bench-4-is-saturated/"
     ],
@@ -5333,7 +5333,7 @@
     ]
   },
   "pwn.ai": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://pwn.ai/blog/pwnescape"
     ],
@@ -5393,7 +5393,7 @@
     ]
   },
   "qwen.ai": {
-    "count": 47,
+    "count": 48,
     "example_links": [
       "https://qwen.ai/blog?id=qwen3.8-flash-next"
     ],
@@ -5403,7 +5403,7 @@
     ]
   },
   "radar.cloudflare.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://radar.cloudflare.com/certificate-transparency"
     ],
@@ -5535,7 +5535,7 @@
     ]
   },
   "reuters.com": {
-    "count": 483,
+    "count": 485,
     "example_links": [
       "https://www.reuters.com/business/finance/anthropics-mythos-sends-us-banks-rushing-plug-cyber-holes-2026-05-12/",
       "https://www.reuters.com/technology/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says-2026-08-31/?ref=wheresyoured.at",
@@ -5674,7 +5674,7 @@
     ]
   },
   "saweis.net": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://saweis.net/posts/rsa-896.html"
     ],
@@ -5717,7 +5717,7 @@
     ]
   },
   "sec.gov": {
-    "count": 170,
+    "count": 172,
     "example_links": [
       "https://www.sec.gov/Archives/edgar/data/1819989/000095010325015073/dp237633_ex9901.htm?ref=wheresyoured.at",
       "https://www.sec.gov/newsroom/press-releases/2022-79?ref=wheresyoured.at",
@@ -5854,7 +5854,7 @@
     ]
   },
   "skill.md": {
-    "count": 44,
+    "count": 45,
     "example_links": [
       "http://skill.md"
     ],
@@ -5886,7 +5886,7 @@
     ]
   },
   "sshole.com": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "http://sshole.com"
     ],
@@ -5946,7 +5946,7 @@
     ]
   },
   "storage.courtlistener.com": {
-    "count": 24,
+    "count": 25,
     "example_links": [
       "https://storage.courtlistener.com/recap/gov.uscourts.nysd.660027/gov.uscourts.nysd.660027.2.0.pdf"
     ],
@@ -5996,7 +5996,7 @@
     ]
   },
   "surgehq.ai": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://surgehq.ai/blog/dayjob"
     ],
@@ -6088,7 +6088,7 @@
     ]
   },
   "techcrunch.com": {
-    "count": 208,
+    "count": 209,
     "example_links": [
       "https://techcrunch.com/2025/06/05/cursors-anysphere-nabs-9-9b-valuation-soars-past-500m-arr/?ref=wheresyoured.at",
       "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/?ref=wheresyoured.at",
@@ -6162,7 +6162,7 @@
     ]
   },
   "theguardian.com": {
-    "count": 248,
+    "count": 249,
     "example_links": [
       "https://www.theguardian.com/technology/2026/aug/17/are-microsofts-ai-plans-being-held-back-by-a-shortage-of-chips?ref=wheresyoured.at",
       "https://www.theguardian.com/australia-news/2015/dec/09/australian-mercenary-reportedly-killed-yemen-clashes?ref=wheresyoured.at",
@@ -6189,7 +6189,7 @@
     ]
   },
   "theinformation.com": {
-    "count": 194,
+    "count": 195,
     "example_links": [
       "https://www.theinformation.com/articles/openai-boost-revenue-forecasts-predicts-112-billion-cash-burn-2030?rc=kz8jh3&ref=wheresyoured.at",
       "https://www.theinformation.com/articles/inside-cognitions-booming-growth-high-cash-burn?utm_campaign=Editorial&utm_content=Article&utm_medium=organic_social&utm_source=threads%2Ctwitter&rc=kz8jh3",
@@ -6203,7 +6203,7 @@
     ]
   },
   "thelec.net": {
-    "count": 53,
+    "count": 54,
     "example_links": [
       "https://www.thelec.net/news/articleView.html?idxno=5864"
     ],
@@ -6264,7 +6264,7 @@
     ]
   },
   "thirdmomentresearch.com": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://thirdmomentresearch.com/"
     ],
@@ -6274,7 +6274,7 @@
     ]
   },
   "tiktok.com": {
-    "count": 55,
+    "count": 56,
     "example_links": [
       "https://www.tiktok.com/@moreperfectunion/video/7667664611084078350?ref=wheresyoured.at",
       "https://www.tiktok.com/@kmosbruckergarza/video/7698926071902637342"
@@ -6317,7 +6317,7 @@
     ]
   },
   "together.ai": {
-    "count": 59,
+    "count": 60,
     "example_links": [
       "https://www.together.ai/blog/announcing-our-series-c",
       "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
@@ -6402,7 +6402,7 @@
     ]
   },
   "tridao.me": {
-    "count": 9,
+    "count": 10,
     "example_links": [
       "https://tridao.me/blog/2026/flash4/#feeds-and-speeds"
     ],
@@ -6432,7 +6432,7 @@
     ]
   },
   "ubuntu.com": {
-    "count": 59,
+    "count": 60,
     "example_links": [
       "https://ubuntu.com/security/CVE-2026-64378",
       "https://ubuntu.com/security/CVE-2026-99999"
@@ -6544,7 +6544,7 @@
     ]
   },
   "valenceforge.com": {
-    "count": 34,
+    "count": 35,
     "example_links": [
       "https://valenceforge.com/"
     ],
@@ -6616,7 +6616,7 @@
     ]
   },
   "vllm.ai": {
-    "count": 99,
+    "count": 100,
     "example_links": [
       "https://vllm.ai/blog/2025-10-16-vllm-tpu",
       "https://vllm.ai/blog/2026-07-27-k3",
@@ -6638,7 +6638,7 @@
     ]
   },
   "w.media": {
-    "count": 35,
+    "count": 36,
     "example_links": [
       "https://w.media/airtrunk-proposes-aud-3-7bn-nsw-data-centre-with-aud-37m-community-offer/"
     ],
@@ -6704,7 +6704,7 @@
     ]
   },
   "weather.gov": {
-    "count": 67,
+    "count": 68,
     "example_links": [
       "https://www.weather.gov/iwx/03062026_LowerMichiganTornadoes"
     ],
@@ -6780,7 +6780,7 @@
     ]
   },
   "wiz.io": {
-    "count": 6,
+    "count": 7,
     "example_links": [
       "https://www.wiz.io/blog/litellm-compromised-steals-credentials"
     ],
@@ -6867,7 +6867,7 @@
     ]
   },
   "z.ai": {
-    "count": 106,
+    "count": 108,
     "example_links": [
       "https://z.ai/blog/glm-5.2",
       "http://z.ai",
