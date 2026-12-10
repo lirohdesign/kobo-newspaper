@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Update on Relative Corn and Soybean Returns for 2027",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html",
+      "date": "Wed, 09 Dec 2026 01:14:25 +0000",
+      "summary": "Illinois crop budgets released in late August provided the first look at return prospects for corn and soybean production in Illinois for 2027. Soybeans were projected to be more profitable than corn across all Illinois regions. Current price prospects for next fall suggest lower projected returns\u2026"
+    },
+    {
       "title": "Projected Cattle Finishing Breakeven Prices for 2027",
       "link": "https://farmdocdaily.illinois.edu/2026/12/projected-cattle-finishing-breakeven-prices-for-2027.html",
       "date": "Fri, 04 Dec 2026 15:39:45 +0000",
@@ -55,18 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/11/illinois-yields-in-2026-below-trend.html",
       "date": "Wed, 18 Nov 2026 01:38:30 +0000",
       "summary": "Many Illinois farmers report that 2026 yields fell short of expectations. The November yield forecasts from the USDA also point to below-trend yields. Illinois corn yield is projected at 200 bushels per acre, 17 bushels below trend. Soybean yield is projected at 64 bushels per acre, about 3 bushels\u2026"
-    },
-    {
-      "title": "The Growing Role of ECO and SCO in Federal Crop Insurance Support",
-      "link": "https://farmdocdaily.illinois.edu/2026/11/the-growing-role-of-eco-and-sco-in-federal-crop-insurance-support.html",
-      "date": "Sat, 14 Nov 2026 03:37:15 +0000",
-      "summary": "This article documents increases in premium support associated with two county add-on products: the Supplemental Coverage Option (SCO) and the Enhanced Coverage Option (ECO). Premium support is the amount of\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-08T07:11:18.098004+00:00",
+  "fetched_at": "2026-12-09T05:58:14.700743+00:00",
   "description_unreliable": false
 }
