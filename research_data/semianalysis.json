@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+      "link": "https://newsletter.semianalysis.com/p/vlsi2026",
+      "date": "Thu, 10 Dec 2026 02:40:53 GMT",
+      "summary": "At last year\u2019s VLSI, we learned about the details of Intel 18A for the first time, the future of DRAM architectures, and novel transistor architectures.VLSI is the most prescient semiconductor conference, focusing on the technologies coming to markets within the next few years, along with the\u2026"
+    },
+    {
       "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
       "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
       "date": "Fri, 04 Dec 2026 22:19:30 GMT",
@@ -85,18 +91,12 @@
       "link": "https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration",
       "date": "Mon, 19 Oct 2026 05:39:38 GMT",
       "summary": "Not a week goes without another piece of datacenter FUD. We\u2019ve already debunked in depth why moratoriums aren\u2019t as impactful as one may think. Despite that, many still misunderstand the pace of the global AI datacenter buildout. Just the other week, Brad Gerstner from Altimeter showed our data on\u2026"
-    },
-    {
-      "title": "ASML Is Building a Hybrid Bonding Tool!",
-      "link": "https://newsletter.semianalysis.com/p/asml-is-building-a-hybrid-bonding",
-      "date": "Thu, 15 Oct 2026 19:27:20 GMT",
-      "summary": "ASML has not announced anything yet, but its patent filings, a news report and its own roadmap all suggest so. We believe it will start with a die-to-wafer (D2W) hybrid bonding (HB) tool. This is harder to build than wafer-to-wafer but is where ASML could gain an edge. We see the move as a natural\u2026"
     }
   ],
   "label": "SemiAnalysis",
   "area": "ai_market",
   "site_url": "https://semianalysis.com/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-09T05:58:14.089079+00:00",
+  "fetched_at": "2026-12-10T09:51:03.047078+00:00",
   "description_unreliable": false
 }
