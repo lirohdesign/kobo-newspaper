@@ -1,18 +1,11 @@
 {
   "id": "justsecurity_litigation",
-  "status": "ok",
-  "items": [
-    {
-      "title": "Litigation tracker \u2014 2026-12-09",
-      "link": "https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/#snapshot-2026-12-09",
-      "date": "2026-12-09",
-      "summary": "1,014 cases currently tracked (page modified 2026-12-08)."
-    }
-  ],
+  "status": "empty",
+  "items": [],
   "label": "Just Security \u2014 litigation tracker case count",
   "area": "visibility",
   "site_url": "https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-09T05:59:13.031488+00:00",
+  "fetched_at": "2026-12-10T09:51:42.421048+00:00",
   "description_unreliable": false
 }
