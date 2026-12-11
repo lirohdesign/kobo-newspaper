@@ -3,16 +3,16 @@
   "status": "ok",
   "items": [
     {
-      "title": "OFAC SDN list by program \u2014 2026-12-10",
-      "link": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists#snapshot-2026-12-10",
-      "date": "2026-12-10",
-      "summary": "19633 entries on the SDN list (file last modified 2026-12-09). Russia/Ukraine: 6732, Iran: 4146, SDGT: 3414. SDGT is counter-terrorism and not Gaza-specific."
+      "title": "OFAC SDN list by program \u2014 2026-12-11",
+      "link": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists#snapshot-2026-12-11",
+      "date": "2026-12-11",
+      "summary": "19635 entries on the SDN list (file last modified 2026-12-10). Russia/Ukraine: 6732, Iran: 4146, SDGT: 3416. SDGT is counter-terrorism and not Gaza-specific."
     }
   ],
   "label": "OFAC sanctions list \u2014 entries by program",
   "area": "conflict",
   "site_url": "https://ofac.treasury.gov/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-10T09:51:37.085267+00:00",
+  "fetched_at": "2026-12-11T11:00:26.663055+00:00",
   "description_unreliable": false
 }
