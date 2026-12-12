@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "What happens if AI revenue growth doesn't slow?",
+      "link": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+      "date": "Thu, 10 Dec 2026 18:26:05 GMT",
+      "summary": "This is a guest post by Joan Cabezas, an independent researcher working on benchmarks and investing in data and compute at Base10.Last year, Anthropic aimed to more than double its annualized revenue from $9 billion to at least $20 billion. That would have implied growing about 7\u20139% each month \u2014 a\u2026"
+    },
+    {
       "title": "What Huawei\u2019s Horinger data center reveals about China\u2019s compute gap",
       "link": "https://epochai.substack.com/p/what-huaweis-horinger-data-center",
       "date": "Thu, 12 Nov 2026 16:03:15 GMT",
@@ -85,18 +91,12 @@
       "link": "https://epochai.substack.com/p/9-big-questions-benchmarks-can-help",
       "date": "Fri, 14 Aug 2026 17:15:24 GMT",
       "summary": "This post is part of Epoch AI\u2019s Gradient Updates newsletter, which shares more opinionated or informal takes on big questions in AI progress. These posts solely represent the views of the authors, and do not necessarily reflect the views of Epoch AI as a whole.In this post, I lay out some big\u2026"
-    },
-    {
-      "title": "Will financing bottleneck AI compute? An Anthropic case study",
-      "link": "https://epochai.substack.com/p/will-financing-bottleneck-ai-compute",
-      "date": "Thu, 13 Aug 2026 21:15:46 GMT",
-      "summary": "This post is part of Epoch AI\u2019s Gradient Updates newsletter, which shares more opinionated or informal takes on big questions in AI progress. These posts solely represent the views of the authors, and do not necessarily reflect the views of Epoch AI as a whole.Compute scaling has driven much of the\u2026"
     }
   ],
   "label": "Epoch AI \u2014 Gradient Updates & Data Insights",
   "area": "ai_market",
   "site_url": "https://epoch.ai/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-10T09:51:02.865982+00:00",
+  "fetched_at": "2026-12-11T10:59:48.123631+00:00",
   "description_unreliable": false
 }
