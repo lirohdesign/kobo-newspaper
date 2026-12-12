@@ -3,9 +3,9 @@
   "status": "ok",
   "items": [
     {
-      "title": "Atlas of Surveillance \u2014 2026-12-11",
-      "link": "https://atlasofsurveillance.org/#snapshot-2026-12-11",
-      "date": "2026-12-11",
+      "title": "Atlas of Surveillance \u2014 2026-12-12",
+      "link": "https://atlasofsurveillance.org/#snapshot-2026-12-12",
+      "date": "2026-12-12",
       "summary": "15239 records across 7748 agencies. Top technologies: Body-worn Cameras 5647, Automated License Plate Readers 3865, Drones 1932, Third-party Investigative Platforms 1071, Face Recognition 987, Camera Registry 829. Indiana: 341 records; Automated License Plate Readers 145, Body-worn Cameras 112, Drones 38, Camera Registry 15."
     }
   ],
@@ -13,6 +13,6 @@
   "area": "visibility",
   "site_url": "https://atlasofsurveillance.org/",
   "cadence": "monthly",
-  "fetched_at": "2026-12-11T11:00:31.296806+00:00",
+  "fetched_at": "2026-12-12T11:19:15.409064+00:00",
   "description_unreliable": false
 }

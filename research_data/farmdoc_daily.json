@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Crop Machinery Costs",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/crop-machinery-costs-2.html",
+      "date": "Fri, 11 Dec 2026 15:25:58 +0000",
+      "summary": "Crop machinery cost is computed by summing economic depreciation, interest, property taxes, insurance, repairs, fuel and lubricants, and custom hire and rental expenses. This article examines crop machinery costs for crop farms using data from 2007 to 2025. Machinery costs per acre were lower for\u2026"
+    },
+    {
       "title": "GDP Trends Show Farming-Dependent Counties Lag Behind Other County Types",
       "link": "https://farmdocdaily.illinois.edu/2026/12/gdp-trends-show-farming-dependent-counties-lag-behind-other-county-types.html",
       "date": "Thu, 10 Dec 2026 14:10:53 +0000",
@@ -55,18 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/11/is-tax-planning-needed-for-2026.html",
       "date": "Fri, 20 Nov 2026 15:28:29 +0000",
       "summary": "As the end of the calendar year draws near and harvest has mostly wrapped up, it is a good time to review your records and either start or update income\u2026"
-    },
-    {
-      "title": "Old Gavels, New Hands: Can the Next Congress Begin to Repair Farm Policy?",
-      "link": "https://farmdocdaily.illinois.edu/2026/11/old-gavels-new-hands-can-the-next-congress-begin-to-repair-farm-policy.html",
-      "date": "Fri, 20 Nov 2026 02:07:46 +0000",
-      "summary": "The 120th United States Congress will be sworn into office on January 3, 2027. With the new Congress there will be new hands gripping old gavels in many committees and\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-11T10:59:48.588778+00:00",
+  "fetched_at": "2026-12-12T11:18:10.150309+00:00",
   "description_unreliable": false
 }
