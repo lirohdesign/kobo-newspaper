@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Is the US Running Out of People to Build Datacenters?",
+      "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+      "date": "Sat, 12 Dec 2026 08:22:29 GMT",
+      "summary": "The 2027 Datacenter Inflection PointYes, there's a lot going on in the datacenter space right now. Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we laid out last month in \"Datacenters 2027\". The post-midterms political landscape and\u2026"
+    },
+    {
       "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
       "link": "https://newsletter.semianalysis.com/p/vlsi2026",
       "date": "Thu, 10 Dec 2026 02:40:53 GMT",
@@ -85,18 +91,12 @@
       "link": "https://newsletter.semianalysis.com/p/huawei-deepseek",
       "date": "Wed, 21 Oct 2026 17:34:38 GMT",
       "summary": "Right before China\u2019s national day holidays, DeepSeek released Ascend support for TileLang, DeepGEMM, DeepEP, TileKernels, FlashMLA, and DeepSelect.Neither can do this alone. Although they have Pangu, Huawei has no frontier lab to prove their chip can train or infer models, DeepSeek has models but\u2026"
-    },
-    {
-      "title": "Datacenters 2027: The Year of Acceleration, +50GW in a Single Year",
-      "link": "https://newsletter.semianalysis.com/p/datacenters-2027-the-year-of-acceleration",
-      "date": "Mon, 19 Oct 2026 05:39:38 GMT",
-      "summary": "Not a week goes without another piece of datacenter FUD. We\u2019ve already debunked in depth why moratoriums aren\u2019t as impactful as one may think. Despite that, many still misunderstand the pace of the global AI datacenter buildout. Just the other week, Brad Gerstner from Altimeter showed our data on\u2026"
     }
   ],
   "label": "SemiAnalysis",
   "area": "ai_market",
   "site_url": "https://semianalysis.com/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-11T10:59:48.299499+00:00",
+  "fetched_at": "2026-12-12T11:18:09.622520+00:00",
   "description_unreliable": false
 }
