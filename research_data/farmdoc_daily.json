@@ -1,12 +1,72 @@
 {
   "id": "farmdoc_daily",
-  "status": "error",
-  "error": "<urlopen error timed out>",
-  "items": [],
+  "status": "ok",
+  "items": [
+    {
+      "title": "Third Quarter 2026 Agricultural Credit Conditions and Lender Expectations for the Year Ahead",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/third-quarter-2026-agricultural-credit-conditions-and-lender-expectations-for-the-year-ahead.html",
+      "date": "Tue, 15 Dec 2026 01:30:02 +0000",
+      "summary": "On December 9, the Federal Open Market Committee (FOMC) raised the target range for the federal funds rate by a quarter percentage point to 4.00%\u20134.25%. This was the FOMC\u2019s second\u2026"
+    },
+    {
+      "title": "Crop Machinery Costs",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/crop-machinery-costs-2.html",
+      "date": "Fri, 11 Dec 2026 15:25:58 +0000",
+      "summary": "Crop machinery cost is computed by summing economic depreciation, interest, property taxes, insurance, repairs, fuel and lubricants, and custom hire and rental expenses. This article examines crop machinery costs for crop farms using data from 2007 to 2025. Machinery costs per acre were lower for\u2026"
+    },
+    {
+      "title": "GDP Trends Show Farming-Dependent Counties Lag Behind Other County Types",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/gdp-trends-show-farming-dependent-counties-lag-behind-other-county-types.html",
+      "date": "Thu, 10 Dec 2026 14:10:53 +0000",
+      "summary": "The counties that USDA ERS categorizes as \u2018farming-dependent\u2019 had real GDP collectively grow at a slower rate (1.8% annually) than the nation (2.7%) during the post-pandemic period from 2022 to 2025. Much of this growth occurred between 2022 and 2023, as real GDP growth for farming-dependent\u2026"
+    },
+    {
+      "title": "Update on Relative Corn and Soybean Returns for 2027",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html",
+      "date": "Wed, 09 Dec 2026 01:14:25 +0000",
+      "summary": "Illinois crop budgets released in late August provided the first look at return prospects for corn and soybean production in Illinois for 2027. Soybeans were projected to be more profitable than corn across all Illinois regions. Current price prospects for next fall suggest lower projected returns\u2026"
+    },
+    {
+      "title": "Projected Cattle Finishing Breakeven Prices for 2027",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/projected-cattle-finishing-breakeven-prices-for-2027.html",
+      "date": "Fri, 04 Dec 2026 15:39:45 +0000",
+      "summary": "This article discussed recent trends in feeding cost of gain, the feeder to fed cattle price ratio, breakeven prices, and cattle finishing net returns and provided projections for 2027. Average cattle finishing net returns in 2025 were estimated to be approximately $250 per head. Average net losses\u2026"
+    },
+    {
+      "title": "Reviewing the Harvest Fuel Relief Payments",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/reviewing-the-harvest-fuel-relief-payments.html",
+      "date": "Fri, 04 Dec 2026 04:37:45 +0000",
+      "summary": "This week, USDA announced payment rates for a Harvest Fuel Relief (HFR) program. The payments were justified based on the substantially higher diesel prices during harvest this fall. Substantial differences in payment rates among different program crops are notable, but not exactly surprising. This\u2026"
+    },
+    {
+      "title": "Farm Agility and Producer Sentiment",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/farm-agility-and-producer-sentiment.html",
+      "date": "Thu, 03 Dec 2026 02:43:46 +0000",
+      "summary": "Building farm resilience requires both the ability to withstand market shocks and the ability to adapt to changing market conditions. This article focuses on the second strategy: farm agility. Agility corresponds to a farm\u2019s ability to spot and exploit market changes in a timely manner. Farms that\u2026"
+    },
+    {
+      "title": "Yields Used for ARC-IC",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/yields-used-for-arc-ic.html",
+      "date": "Wed, 02 Dec 2026 01:47:21 +0000",
+      "summary": "Farmers considering ARC-IC for 2026 will need farm yields to establish benchmark revenue and calculate actual revenue. This article addresses common yield certification questions, including missing records, operator changes, seed corn, organic, irrigated and non-irrigated practices and prevented\u2026"
+    },
+    {
+      "title": "Season\u2019s Eatings: Holiday Meals and Food Price Concerns",
+      "link": "https://farmdocdaily.illinois.edu/2026/11/seasons-eatings-holiday-meals-and-food-price-concerns.html",
+      "date": "Thu, 26 Nov 2026 02:18:52 +0000",
+      "summary": "Introduction As the holiday season approaches, many households are planning gatherings and preparing tables for festive meals. An added stress for many during the holidays is the rising cost of\u2026"
+    },
+    {
+      "title": "Consider ARC-IC for FSA Farms Planted Entirely to Corn",
+      "link": "https://farmdocdaily.illinois.edu/2026/11/consider-arc-ic-for-fsa-farms-planted-entirely-to-corn.html",
+      "date": "Tue, 24 Nov 2026 15:31:59 +0000",
+      "summary": "Agriculture Risk Coverage at the individual level (ARC-IC) deserves consideration for 2026 on Farm Service Agency (FSA) farms planted entirely to corn with relatively low yields. ARC-IC bases its revenue\u2026"
+    }
+  ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-14T09:35:59.573184+00:00",
+  "fetched_at": "2026-12-15T15:32:58.663142+00:00",
   "description_unreliable": false
 }
