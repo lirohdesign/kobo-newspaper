@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Changes to SCO in 2027",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/changes-to-sco-in-2027.html",
+      "date": "Wed, 16 Dec 2026 01:28:50 +0000",
+      "summary": "For Illinois corn and soybeans in 2027, the Supplemental Coverage Option (SCO) coverage level will increase from 86% to 90% while the Enhanced Coverage Option (ECO) will only be available\u2026"
+    },
+    {
       "title": "Third Quarter 2026 Agricultural Credit Conditions and Lender Expectations for the Year Ahead",
       "link": "https://farmdocdaily.illinois.edu/2026/12/third-quarter-2026-agricultural-credit-conditions-and-lender-expectations-for-the-year-ahead.html",
       "date": "Tue, 15 Dec 2026 01:30:02 +0000",
@@ -55,18 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/11/seasons-eatings-holiday-meals-and-food-price-concerns.html",
       "date": "Thu, 26 Nov 2026 02:18:52 +0000",
       "summary": "Introduction As the holiday season approaches, many households are planning gatherings and preparing tables for festive meals. An added stress for many during the holidays is the rising cost of\u2026"
-    },
-    {
-      "title": "Consider ARC-IC for FSA Farms Planted Entirely to Corn",
-      "link": "https://farmdocdaily.illinois.edu/2026/11/consider-arc-ic-for-fsa-farms-planted-entirely-to-corn.html",
-      "date": "Tue, 24 Nov 2026 15:31:59 +0000",
-      "summary": "Agriculture Risk Coverage at the individual level (ARC-IC) deserves consideration for 2026 on Farm Service Agency (FSA) farms planted entirely to corn with relatively low yields. ARC-IC bases its revenue\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-15T15:32:58.663142+00:00",
+  "fetched_at": "2026-12-16T09:33:10.568348+00:00",
   "description_unreliable": false
 }
