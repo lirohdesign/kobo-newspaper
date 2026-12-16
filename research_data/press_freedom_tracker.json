@@ -3,16 +3,16 @@
   "status": "ok",
   "items": [
     {
-      "title": "Press Freedom Tracker year to date \u2014 2026-12-14",
-      "link": "https://pressfreedomtracker.us/#snapshot-2026-12-14",
-      "date": "2026-12-14",
-      "summary": "219 incidents Jan 1 to Dec 14, 2026 excluding chilling statements (295 in the same span of 2025); latest incident dated 2026-12-05. By category: Assault 105, Arrest/Criminal Charge 46, Equipment Damage 32, Subpoena/Legal Order 26, Chilling Statement 22, Other Incident 14, Denial of Access 9, Equipment Search or Seizure 8, Leak Case 5, Prior Restraint 3, Border Stop 1."
+      "title": "Press Freedom Tracker year to date \u2014 2026-12-15",
+      "link": "https://pressfreedomtracker.us/#snapshot-2026-12-15",
+      "date": "2026-12-15",
+      "summary": "221 incidents Jan 1 to Dec 15, 2026 excluding chilling statements (295 in the same span of 2025); latest incident dated 2026-12-04. By category: Assault 107, Arrest/Criminal Charge 46, Equipment Damage 32, Subpoena/Legal Order 26, Chilling Statement 22, Other Incident 14, Denial of Access 9, Equipment Search or Seizure 8, Leak Case 5, Prior Restraint 3, Border Stop 1."
     }
   ],
   "label": "U.S. Press Freedom Tracker \u2014 incidents against journalists",
   "area": "visibility",
   "site_url": "https://pressfreedomtracker.us/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-14T09:36:50.317380+00:00",
+  "fetched_at": "2026-12-15T15:33:52.224236+00:00",
   "description_unreliable": false
 }
