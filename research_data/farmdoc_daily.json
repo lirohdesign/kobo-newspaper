@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Brazilian Ranchers with Labor Violations Continue to Sell Cattle into International Supply Chains",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/brazilian-ranchers-with-labor-violations-continue-to-sell-cattle-into-international-supply-chains.html",
+      "date": "Wed, 16 Dec 2026 14:33:16 +0000",
+      "summary": "Brazil is the world\u2019s leading exporter of beef and is increasingly an exporter of beef to the United States (Hanrahan, May 7, 2026, Farm Policy News). In September of this\u2026"
+    },
+    {
       "title": "Changes to SCO in 2027",
       "link": "https://farmdocdaily.illinois.edu/2026/12/changes-to-sco-in-2027.html",
       "date": "Wed, 16 Dec 2026 01:28:50 +0000",
@@ -12,7 +18,7 @@
       "title": "Third Quarter 2026 Agricultural Credit Conditions and Lender Expectations for the Year Ahead",
       "link": "https://farmdocdaily.illinois.edu/2026/12/third-quarter-2026-agricultural-credit-conditions-and-lender-expectations-for-the-year-ahead.html",
       "date": "Tue, 15 Dec 2026 01:30:02 +0000",
-      "summary": "On December 9, the Federal Open Market Committee (FOMC) raised the target range for the federal funds rate by a quarter percentage point to 4.00%\u20134.25%. This was the FOMC\u2019s second\u2026"
+      "summary": "Agricultural credit conditions remain weak. In the third quarter, more lenders in all five of the surveyed Federal Reserve districts reported lower repayment rates than higher repayment rates compared with a year earlier, although the margin narrowed in both districts covering Illinois. Looking\u2026"
     },
     {
       "title": "Crop Machinery Costs",
@@ -55,18 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/12/yields-used-for-arc-ic.html",
       "date": "Wed, 02 Dec 2026 01:47:21 +0000",
       "summary": "Farmers considering ARC-IC for 2026 will need farm yields to establish benchmark revenue and calculate actual revenue. This article addresses common yield certification questions, including missing records, operator changes, seed corn, organic, irrigated and non-irrigated practices and prevented\u2026"
-    },
-    {
-      "title": "Season\u2019s Eatings: Holiday Meals and Food Price Concerns",
-      "link": "https://farmdocdaily.illinois.edu/2026/11/seasons-eatings-holiday-meals-and-food-price-concerns.html",
-      "date": "Thu, 26 Nov 2026 02:18:52 +0000",
-      "summary": "Introduction As the holiday season approaches, many households are planning gatherings and preparing tables for festive meals. An added stress for many during the holidays is the rising cost of\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-16T09:33:10.568348+00:00",
+  "fetched_at": "2026-12-17T01:51:20.146683+00:00",
   "description_unreliable": false
 }
