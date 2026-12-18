@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Ingot We Trust: Musk\u2019s Moves Towards U.S. Solar Supremacy",
+      "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+      "date": "Thu, 17 Dec 2026 15:05:16 GMT",
+      "summary": "The Anomaly in the DataFactories and construction projects start as a paper trail before they ever break ground. For a solar factory there are of course permitting requests, but more than that tools have to be ordered, assembled, and shipped a year or more before the first wafer is made. When they\u2026"
+    },
+    {
       "title": "Is the US Running Out of People to Build Datacenters?",
       "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
       "date": "Sat, 12 Dec 2026 08:22:29 GMT",
@@ -85,18 +91,12 @@
       "link": "https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at",
       "date": "Fri, 23 Oct 2026 19:06:44 GMT",
       "summary": "Trainium has already proven itself in the realm of inference. Anthropic is running production inference and RL rollouts on Trainium2 and Trainium3. Historically, Trainium has been great for inference but not the best fit for research training. In inference, the model architecture changes at a much\u2026"
-    },
-    {
-      "title": "The Huawei-DeepSeek Symbiosis",
-      "link": "https://newsletter.semianalysis.com/p/huawei-deepseek",
-      "date": "Wed, 21 Oct 2026 17:34:38 GMT",
-      "summary": "Right before China\u2019s national day holidays, DeepSeek released Ascend support for TileLang, DeepGEMM, DeepEP, TileKernels, FlashMLA, and DeepSelect.Neither can do this alone. Although they have Pangu, Huawei has no frontier lab to prove their chip can train or infer models, DeepSeek has models but\u2026"
     }
   ],
   "label": "SemiAnalysis",
   "area": "ai_market",
   "site_url": "https://semianalysis.com/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-17T01:51:19.918668+00:00",
+  "fetched_at": "2026-12-18T00:52:16.372768+00:00",
   "description_unreliable": false
 }
