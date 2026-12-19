@@ -3,6 +3,18 @@
   "status": "ok",
   "items": [
     {
+      "title": "When Creating 2027 Crop Budgets, Keep In Mind Family Living Costs",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/when-creating-2027-crop-budgets-keep-in-mind-family-living-costs.html",
+      "date": "Fri, 18 Dec 2026 15:25:26 +0000",
+      "summary": "In 2025, the total noncapital living expenses of 1,313 farm families enrolled in the Illinois Farm Business Farm Management Association (FBFM) averaged $96,383\u2013or about $8,000 a month for each family\u2026"
+    },
+    {
+      "title": "The 119th Congress Will Finally Finish the Farm Bill",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/the-119th-congress-will-finally-finish-the-farm-bill.html",
+      "date": "Fri, 18 Dec 2026 04:03:45 +0000",
+      "summary": "On Friday, December 18, 2026, Congress will finally finish the Farm Bill. On Thursday, Senators voted 92 to 7 to invoke cloture on the compromise version previously passed by the\u2026"
+    },
+    {
       "title": "Brazilian Ranchers with Labor Violations Continue to Sell Cattle into International Supply Chains",
       "link": "https://farmdocdaily.illinois.edu/2026/12/brazilian-ranchers-with-labor-violations-continue-to-sell-cattle-into-international-supply-chains.html",
       "date": "Wed, 16 Dec 2026 14:33:16 +0000",
@@ -49,24 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/12/reviewing-the-harvest-fuel-relief-payments.html",
       "date": "Fri, 04 Dec 2026 04:37:45 +0000",
       "summary": "This week, USDA announced payment rates for a Harvest Fuel Relief (HFR) program. The payments were justified based on the substantially higher diesel prices during harvest this fall. Substantial differences in payment rates among different program crops are notable, but not exactly surprising. This\u2026"
-    },
-    {
-      "title": "Farm Agility and Producer Sentiment",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/farm-agility-and-producer-sentiment.html",
-      "date": "Thu, 03 Dec 2026 02:43:46 +0000",
-      "summary": "Building farm resilience requires both the ability to withstand market shocks and the ability to adapt to changing market conditions. This article focuses on the second strategy: farm agility. Agility corresponds to a farm\u2019s ability to spot and exploit market changes in a timely manner. Farms that\u2026"
-    },
-    {
-      "title": "Yields Used for ARC-IC",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/yields-used-for-arc-ic.html",
-      "date": "Wed, 02 Dec 2026 01:47:21 +0000",
-      "summary": "Farmers considering ARC-IC for 2026 will need farm yields to establish benchmark revenue and calculate actual revenue. This article addresses common yield certification questions, including missing records, operator changes, seed corn, organic, irrigated and non-irrigated practices and prevented\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-18T00:52:16.810951+00:00",
+  "fetched_at": "2026-12-19T00:46:12.473830+00:00",
   "description_unreliable": false
 }
