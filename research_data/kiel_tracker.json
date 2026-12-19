@@ -1,12 +1,11 @@
 {
   "id": "kiel_tracker",
-  "status": "error",
-  "error": "<urlopen error timed out>",
+  "status": "empty",
   "items": [],
   "label": "Kiel Institute \u2014 Ukraine Support Tracker releases",
   "area": "conflict",
   "site_url": "https://www.kielinstitut.de/topics/war-against-ukraine/ukraine-support-tracker/",
   "cadence": "monthly",
-  "fetched_at": "2026-12-19T00:48:56.442247+00:00",
+  "fetched_at": "2026-12-19T23:58:32.287100+00:00",
   "description_unreliable": false
 }
