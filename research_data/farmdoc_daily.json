@@ -1,72 +1,12 @@
 {
   "id": "farmdoc_daily",
-  "status": "ok",
-  "items": [
-    {
-      "title": "When Creating 2027 Crop Budgets, Keep In Mind Family Living Costs",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/when-creating-2027-crop-budgets-keep-in-mind-family-living-costs.html",
-      "date": "Fri, 18 Dec 2026 15:25:26 +0000",
-      "summary": "In 2025, the total noncapital living expenses of 1,313 farm families enrolled in the Illinois Farm Business Farm Management Association (FBFM) averaged $96,383\u2013or about $8,000 a month for each family\u2026"
-    },
-    {
-      "title": "The 119th Congress Will Finally Finish the Farm Bill",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/the-119th-congress-will-finally-finish-the-farm-bill.html",
-      "date": "Fri, 18 Dec 2026 04:03:45 +0000",
-      "summary": "On Friday, December 18, 2026, Congress will finally finish the Farm Bill. On Thursday, Senators voted 92 to 7 to invoke cloture on the compromise version previously passed by the\u2026"
-    },
-    {
-      "title": "Brazilian Ranchers with Labor Violations Continue to Sell Cattle into International Supply Chains",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/brazilian-ranchers-with-labor-violations-continue-to-sell-cattle-into-international-supply-chains.html",
-      "date": "Wed, 16 Dec 2026 14:33:16 +0000",
-      "summary": "Brazil is the world\u2019s leading exporter of beef and is increasingly an exporter of beef to the United States (Hanrahan, May 7, 2026, Farm Policy News). In September of this\u2026"
-    },
-    {
-      "title": "Changes to SCO in 2027",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/changes-to-sco-in-2027.html",
-      "date": "Wed, 16 Dec 2026 01:28:50 +0000",
-      "summary": "For Illinois corn and soybeans in 2027, the Supplemental Coverage Option (SCO) coverage level will increase from 86% to 90% while the Enhanced Coverage Option (ECO) will only be available\u2026"
-    },
-    {
-      "title": "Third Quarter 2026 Agricultural Credit Conditions and Lender Expectations for the Year Ahead",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/third-quarter-2026-agricultural-credit-conditions-and-lender-expectations-for-the-year-ahead.html",
-      "date": "Tue, 15 Dec 2026 01:30:02 +0000",
-      "summary": "Agricultural credit conditions remain weak. In the third quarter, more lenders in all five of the surveyed Federal Reserve districts reported lower repayment rates than higher repayment rates compared with a year earlier, although the margin narrowed in both districts covering Illinois. Looking\u2026"
-    },
-    {
-      "title": "Crop Machinery Costs",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/crop-machinery-costs-2.html",
-      "date": "Fri, 11 Dec 2026 15:25:58 +0000",
-      "summary": "Crop machinery cost is computed by summing economic depreciation, interest, property taxes, insurance, repairs, fuel and lubricants, and custom hire and rental expenses. This article examines crop machinery costs for crop farms using data from 2007 to 2025. Machinery costs per acre were lower for\u2026"
-    },
-    {
-      "title": "GDP Trends Show Farming-Dependent Counties Lag Behind Other County Types",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/gdp-trends-show-farming-dependent-counties-lag-behind-other-county-types.html",
-      "date": "Thu, 10 Dec 2026 14:10:53 +0000",
-      "summary": "The counties that USDA ERS categorizes as \u2018farming-dependent\u2019 had real GDP collectively grow at a slower rate (1.8% annually) than the nation (2.7%) during the post-pandemic period from 2022 to 2025. Much of this growth occurred between 2022 and 2023, as real GDP growth for farming-dependent\u2026"
-    },
-    {
-      "title": "Update on Relative Corn and Soybean Returns for 2027",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html",
-      "date": "Wed, 09 Dec 2026 01:14:25 +0000",
-      "summary": "Illinois crop budgets released in late August provided the first look at return prospects for corn and soybean production in Illinois for 2027. Soybeans were projected to be more profitable than corn across all Illinois regions. Current price prospects for next fall suggest lower projected returns\u2026"
-    },
-    {
-      "title": "Projected Cattle Finishing Breakeven Prices for 2027",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/projected-cattle-finishing-breakeven-prices-for-2027.html",
-      "date": "Fri, 04 Dec 2026 15:39:45 +0000",
-      "summary": "This article discussed recent trends in feeding cost of gain, the feeder to fed cattle price ratio, breakeven prices, and cattle finishing net returns and provided projections for 2027. Average cattle finishing net returns in 2025 were estimated to be approximately $250 per head. Average net losses\u2026"
-    },
-    {
-      "title": "Reviewing the Harvest Fuel Relief Payments",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/reviewing-the-harvest-fuel-relief-payments.html",
-      "date": "Fri, 04 Dec 2026 04:37:45 +0000",
-      "summary": "This week, USDA announced payment rates for a Harvest Fuel Relief (HFR) program. The payments were justified based on the substantially higher diesel prices during harvest this fall. Substantial differences in payment rates among different program crops are notable, but not exactly surprising. This\u2026"
-    }
-  ],
+  "status": "error",
+  "error": "<urlopen error timed out>",
+  "items": [],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-19T00:46:12.473830+00:00",
+  "fetched_at": "2026-12-19T23:56:50.168628+00:00",
   "description_unreliable": false
 }
