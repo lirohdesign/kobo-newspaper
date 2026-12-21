@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
+      "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+      "date": "Sun, 20 Dec 2026 05:34:35 GMT",
+      "summary": "In our last report, we took readers inside Envision\u2019s 800MW campus, one of the largest single datacenter sites in China. On the same trip, we drove through Inner Mongolia\u2019s two largest datacenter hubs, Ulanqab and Horinger. What we saw on the ground exceeded our expectations. First, the scale is\u2026"
+    },
+    {
       "title": "Ingot We Trust: Musk\u2019s Moves Towards U.S. Solar Supremacy",
       "link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
       "date": "Thu, 17 Dec 2026 15:05:16 GMT",
@@ -85,18 +91,12 @@
       "link": "https://newsletter.semianalysis.com/p/the-datacenter-backlash-goes-bipartisan",
       "date": "Sun, 01 Nov 2026 18:40:45 GMT",
       "summary": "The 2027 datacenter boom is already being built, and next week\u2019s midterms won\u2019t stop it now. Roughly three-quarters of the 33.8 GW due across our top 20 states is already under construction, which is why we remain comfortable with the global +50 GW year we laid out in our Oct. 16 article. The\u2026"
-    },
-    {
-      "title": "Amazon\u2019s Trainium Takes a Strike at the Training King",
-      "link": "https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at",
-      "date": "Fri, 23 Oct 2026 19:06:44 GMT",
-      "summary": "Trainium has already proven itself in the realm of inference. Anthropic is running production inference and RL rollouts on Trainium2 and Trainium3. Historically, Trainium has been great for inference but not the best fit for research training. In inference, the model architecture changes at a much\u2026"
     }
   ],
   "label": "SemiAnalysis",
   "area": "ai_market",
   "site_url": "https://semianalysis.com/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-19T23:56:30.106134+00:00",
+  "fetched_at": "2026-12-21T00:33:45.859211+00:00",
   "description_unreliable": false
 }
