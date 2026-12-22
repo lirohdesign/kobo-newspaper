@@ -3,9 +3,9 @@
   "status": "ok",
   "items": [
     {
-      "title": "Indiana data-center tracker \u2014 2026-12-21",
-      "link": "https://www.interconnection.fyi/data-center/state/IN#snapshot-2026-12-21",
-      "date": "2026-12-21",
+      "title": "Indiana data-center tracker \u2014 2026-12-22",
+      "link": "https://www.interconnection.fyi/data-center/state/IN#snapshot-2026-12-22",
+      "date": "2026-12-22",
       "summary": "77 tracked Indiana data-center projects: 43 Proposed, 19 Cancelled, 8 Construction, 7 Operational. Top counties by project count: Lake (11), LaPorte (8), Marion (8), Porter (7), St. Joseph (6)."
     }
   ],
@@ -13,6 +13,6 @@
   "area": "grid_buildout",
   "site_url": "https://www.interconnection.fyi/data-center/state/IN",
   "cadence": "weekly",
-  "fetched_at": "2026-12-21T00:33:47.406707+00:00",
+  "fetched_at": "2026-12-22T02:46:54.075211+00:00",
   "description_unreliable": false
 }
