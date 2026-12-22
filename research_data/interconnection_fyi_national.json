@@ -3,9 +3,9 @@
   "status": "ok",
   "items": [
     {
-      "title": "US data-center tracker \u2014 2026-12-21",
-      "link": "https://www.interconnection.fyi/data-center#snapshot-2026-12-21",
-      "date": "2026-12-21",
+      "title": "US data-center tracker \u2014 2026-12-22",
+      "link": "https://www.interconnection.fyi/data-center#snapshot-2026-12-22",
+      "date": "2026-12-22",
       "summary": "4020 projects across 46 US state pages: 2310 Operational, 894 Proposed, 597 Unknown, 159 Construction, 60 Cancelled. Top states by active pipeline (Proposed + Construction): VA (361), TX (288), OH (117), IN (51), NY (37). Indiana: 51 in pipeline (rank 4 of 46, 4.8% of 1053); 7 operational (rank 25, 0.3% of 2310). Tracker headline: 4126 records (2317 Operational, 986 Proposed, 597 Unknown, 159 Construction, 67 Cancelled); not reconcilable with the state-page project lists used above."
     }
   ],
@@ -13,6 +13,6 @@
   "area": "grid_buildout",
   "site_url": "https://www.interconnection.fyi/data-center",
   "cadence": "weekly",
-  "fetched_at": "2026-12-21T00:33:57.612941+00:00",
+  "fetched_at": "2026-12-22T02:47:03.379477+00:00",
   "description_unreliable": false
 }
