@@ -1,18 +1,12 @@
 {
   "id": "ccc_protests",
-  "status": "ok",
-  "items": [
-    {
-      "title": "Crowd Counting Consortium \u2014 version 18.0, data through 2026-05",
-      "link": "https://doi.org/10.7910/DVN/RI9JFU#v18.0",
-      "date": "2026-05",
-      "summary": "Dataverse version 18.0 (posted 2026-09-10), data through 2026-05. Events by month: 2025-12 2348, 2026-01 6226, 2026-02 3343, 2026-03 6620, 2026-04 3284, 2026-05 4534. Indiana: 2025-12 107, 2026-01 137, 2026-02 128, 2026-03 180, 2026-04 121, 2026-05 128."
-    }
-  ],
+  "status": "error",
+  "error": "HTTP Error 403: Forbidden",
+  "items": [],
   "label": "Crowd Counting Consortium \u2014 US protest events",
   "area": "visibility",
   "site_url": "https://ash.harvard.edu/programs/crowd-counting-consortium/",
   "cadence": "monthly",
-  "fetched_at": "2026-12-22T02:47:59.315097+00:00",
+  "fetched_at": "2026-12-23T01:32:41.737717+00:00",
   "description_unreliable": false
 }
