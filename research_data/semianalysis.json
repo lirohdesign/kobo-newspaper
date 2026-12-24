@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Congress Is Sleepwalking Into War With China",
+      "link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+      "date": "Wed, 23 Dec 2026 14:03:11 GMT",
+      "summary": "PolicyAnalysis is back! We had no intention to become a think tank, but\u2026 here we are.Lets recap the last few weeks:Nov 19: BIS put out an IFR on remote access (FR Doc. 2026-23529) which we covered here. It closed the remote access loophole with a Feb 17 deadline for compliance and added license\u2026"
+    },
+    {
       "title": "China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
       "link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
       "date": "Sun, 20 Dec 2026 05:34:35 GMT",
@@ -85,18 +91,12 @@
       "link": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities",
       "date": "Mon, 02 Nov 2026 01:51:42 GMT",
       "summary": "GDPx is a benchmark that covers the most valuable domains for frontier intelligence. It aims to be the world\u2019s best benchmark for measuring general agentic capabilities.We believe the first trillion dollars of AI revenue will be concentrated in sectors that can deploy frontier intelligence at high\u2026"
-    },
-    {
-      "title": "The Datacenter Backlash Goes Bipartisan: Next Week's Midterms and the 2028 Buildout",
-      "link": "https://newsletter.semianalysis.com/p/the-datacenter-backlash-goes-bipartisan",
-      "date": "Sun, 01 Nov 2026 18:40:45 GMT",
-      "summary": "The 2027 datacenter boom is already being built, and next week\u2019s midterms won\u2019t stop it now. Roughly three-quarters of the 33.8 GW due across our top 20 states is already under construction, which is why we remain comfortable with the global +50 GW year we laid out in our Oct. 16 article. The\u2026"
     }
   ],
   "label": "SemiAnalysis",
   "area": "ai_market",
   "site_url": "https://semianalysis.com/",
   "cadence": "weekly",
-  "fetched_at": "2026-12-23T01:31:43.469073+00:00",
+  "fetched_at": "2026-12-24T01:38:32.938325+00:00",
   "description_unreliable": false
 }

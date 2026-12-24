@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "Crop Machinery Investment",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/crop-machinery-investment-2.html",
+      "date": "Wed, 23 Dec 2026 15:22:37 +0000",
+      "summary": "A previous article discussed crop machinery costs and investment through 2024 (Langemeier, 2025). This article provides an update on trends in machinery investment per acre and net annual investment per\u2026"
+    },
+    {
       "title": "Release of 2027 Crop Insurance Decision Tool",
       "link": "https://farmdocdaily.illinois.edu/2026/12/release-of-2027-crop-insurance-decision-tool.html",
       "date": "Wed, 23 Dec 2026 00:50:27 +0000",
@@ -55,18 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/12/gdp-trends-show-farming-dependent-counties-lag-behind-other-county-types.html",
       "date": "Thu, 10 Dec 2026 14:10:53 +0000",
       "summary": "The counties that USDA ERS categorizes as \u2018farming-dependent\u2019 had real GDP collectively grow at a slower rate (1.8% annually) than the nation (2.7%) during the post-pandemic period from 2022 to 2025. Much of this growth occurred between 2022 and 2023, as real GDP growth for farming-dependent\u2026"
-    },
-    {
-      "title": "Update on Relative Corn and Soybean Returns for 2027",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/update-on-relative-corn-and-soybean-returns-for-2027.html",
-      "date": "Wed, 09 Dec 2026 01:14:25 +0000",
-      "summary": "Illinois crop budgets released in late August provided the first look at return prospects for corn and soybean production in Illinois for 2027. Soybeans were projected to be more profitable than corn across all Illinois regions. Current price prospects for next fall suggest lower projected returns\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-23T01:31:44.249029+00:00",
+  "fetched_at": "2026-12-24T01:38:33.322123+00:00",
   "description_unreliable": false
 }
