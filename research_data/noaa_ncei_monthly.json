@@ -6,19 +6,19 @@
       "title": "Indiana Monthly Climate Summary \u2014 2026-11",
       "link": "https://www.ncei.noaa.gov/access/monitoring/monthly-report/#indiana-2026-11",
       "date": "2026-11",
-      "summary": "Indiana climate summary, 2026-11 (station-average, 533 station-months): Avg temp: 46.5\u00b0F, Avg high: 57.1\u00b0F, Avg low: 36.0\u00b0F, Total precip: 3.3in."
+      "summary": "Indiana climate summary, 2026-11 (station-average, 604 station-months): Avg temp: 46.6\u00b0F, Avg high: 57.0\u00b0F, Avg low: 36.2\u00b0F, Total precip: 3.3in."
     },
     {
       "title": "Michigan Monthly Climate Summary \u2014 2026-11",
       "link": "https://www.ncei.noaa.gov/access/monitoring/monthly-report/#michigan-2026-11",
       "date": "2026-11",
-      "summary": "Michigan climate summary, 2026-11 (station-average, 570 station-months): Avg temp: 43.3\u00b0F, Avg high: 51.9\u00b0F, Avg low: 34.8\u00b0F, Total precip: 2.0in."
+      "summary": "Michigan climate summary, 2026-11 (station-average, 653 station-months): Avg temp: 43.5\u00b0F, Avg high: 51.9\u00b0F, Avg low: 35.0\u00b0F, Total precip: 2.0in."
     }
   ],
   "label": "NOAA NCEI Monthly Climate Summary \u2014 Indiana/Michigan",
   "area": "climate_drought",
   "site_url": "https://www.ncei.noaa.gov/access/monitoring/monthly-report/",
   "cadence": "monthly",
-  "fetched_at": "2026-12-26T01:28:28.033078+00:00",
+  "fetched_at": "2026-12-27T00:58:22.597000+00:00",
   "description_unreliable": false
 }
