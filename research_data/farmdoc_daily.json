@@ -3,6 +3,12 @@
   "status": "ok",
   "items": [
     {
+      "title": "A Bearish Surprise for Hog Markets",
+      "link": "https://farmdocdaily.illinois.edu/2026/12/a-bearish-surprise-for-hog-markets.html",
+      "date": "Mon, 28 Dec 2026 16:20:04 +0000",
+      "summary": "The USDA\u2019s December Hogs and Pigs report places the December 1 inventory of all hogs and pigs at 75.8 million head, up 0.4% from last quarter and 0.6% year-over-year. The\u2026"
+    },
+    {
       "title": "Crop Machinery Investment",
       "link": "https://farmdocdaily.illinois.edu/2026/12/crop-machinery-investment-2.html",
       "date": "Wed, 23 Dec 2026 15:22:37 +0000",
@@ -55,18 +61,12 @@
       "link": "https://farmdocdaily.illinois.edu/2026/12/crop-machinery-costs-2.html",
       "date": "Fri, 11 Dec 2026 15:25:58 +0000",
       "summary": "Crop machinery cost is computed by summing economic depreciation, interest, property taxes, insurance, repairs, fuel and lubricants, and custom hire and rental expenses. This article examines crop machinery costs for crop farms using data from 2007 to 2025. Machinery costs per acre were lower for\u2026"
-    },
-    {
-      "title": "GDP Trends Show Farming-Dependent Counties Lag Behind Other County Types",
-      "link": "https://farmdocdaily.illinois.edu/2026/12/gdp-trends-show-farming-dependent-counties-lag-behind-other-county-types.html",
-      "date": "Thu, 10 Dec 2026 14:10:53 +0000",
-      "summary": "The counties that USDA ERS categorizes as \u2018farming-dependent\u2019 had real GDP collectively grow at a slower rate (1.8% annually) than the nation (2.7%) during the post-pandemic period from 2022 to 2025. Much of this growth occurred between 2022 and 2023, as real GDP growth for farming-dependent\u2026"
     }
   ],
   "label": "farmdoc daily",
   "area": "agriculture",
   "site_url": "https://farmdocdaily.illinois.edu/",
   "cadence": "weekly_digest",
-  "fetched_at": "2026-12-28T01:27:05.307033+00:00",
+  "fetched_at": "2026-12-29T03:50:12.395656+00:00",
   "description_unreliable": false
 }
