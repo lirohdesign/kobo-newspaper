@@ -3,16 +3,16 @@
   "status": "ok",
   "items": [
     {
-      "title": "Epoch AI data centers (global) \u2014 2026-12-30",
-      "link": "https://epoch.ai/data/ai-data-centers#snapshot-2026-12-30",
-      "date": "2026-12-30",
-      "summary": "Epoch AI covers 101 large AI data centers (81 drawing power now): 16.5 GW current power, 17.5M H100-equivalents, 12 countries with capacity. By power: United States 13.55 GW (82%), Malaysia 1.25 GW (8%), China 1.10 GW (7%), United Arab Emirates 0.20 GW (1%). Indiana: 3 sites, 1.39 GW = 8.4% of the covered global total (Anthropic-Amazon New Carlisle (1037 MW), Google Fort Wayne (173 MW), Meta Jeffersonville (178 MW)). Covered set only, not world capacity; skewed to the US. Dataset updated 2026-12-22."
+      "title": "Epoch AI data centers (global) \u2014 2026-12-31",
+      "link": "https://epoch.ai/data/ai-data-centers#snapshot-2026-12-31",
+      "date": "2026-12-31",
+      "summary": "Epoch AI covers 102 large AI data centers (82 drawing power now): 16.7 GW current power, 17.7M H100-equivalents, 12 countries with capacity. By power: United States 13.72 GW (82%), Malaysia 1.25 GW (8%), China 1.10 GW (7%), United Arab Emirates 0.20 GW (1%). Indiana: 3 sites, 1.39 GW = 8.3% of the covered global total (Anthropic-Amazon New Carlisle (1037 MW), Google Fort Wayne (173 MW), Meta Jeffersonville (178 MW)). Covered set only, not world capacity; skewed to the US. Dataset updated 2026-12-30."
     }
   ],
   "label": "Epoch AI \u2014 AI data centers hub (global benchmark)",
   "area": "grid_buildout",
   "site_url": "https://epoch.ai/data/ai-data-centers",
   "cadence": "weekly",
-  "fetched_at": "2026-12-30T02:01:23.855979+00:00",
+  "fetched_at": "2026-12-31T01:48:48.572485+00:00",
   "description_unreliable": false
 }
