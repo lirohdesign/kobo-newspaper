@@ -3,6 +3,18 @@
   "status": "ok",
   "items": [
     {
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "link": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+      "date": "2026-12-31",
+      "summary": "Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
+    },
+    {
+      "title": "Reported impact snapshot | Gaza Strip (30 December 2026)",
+      "link": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-30-december-2026",
+      "date": "2026-12-30",
+      "summary": "Figures in the PDF: https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_30_December_2026.pdf. Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
+    },
+    {
       "title": "Humanitarian Situation Report | 17 December 2026",
       "link": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
       "date": "2026-12-17",
@@ -25,24 +37,12 @@
       "link": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
       "date": "2026-12-03",
       "summary": "Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
-    },
-    {
-      "title": "Reported impact snapshot | Gaza Strip (2 December 2026)",
-      "link": "https://www.ochaopt.org/content/reported-impact-snapshot-gaza-strip-2-december-2026",
-      "date": "2026-12-02",
-      "summary": "Figures in the PDF: https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_2_December_2026.pdf. Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
-    },
-    {
-      "title": "Humanitarian Situation Report | 26 November 2026",
-      "link": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
-      "date": "2026-11-26",
-      "summary": "Casualty figures are Gaza MoH and Israeli-authority figures, not yet UN-verified (OCHA's disclaimer)."
     }
   ],
   "label": "OCHA oPt \u2014 Gaza reported impact snapshots and situation reports",
   "area": "conflict",
   "site_url": "https://www.ochaopt.org/publications",
   "cadence": "weekly",
-  "fetched_at": "2026-12-31T01:49:07.075459+00:00",
+  "fetched_at": "2027-01-01T01:58:50.266758+00:00",
   "description_unreliable": false
 }
