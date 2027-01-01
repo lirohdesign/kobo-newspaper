@@ -3,16 +3,16 @@
   "status": "ok",
   "items": [
     {
-      "title": "Indiana Drought Monitor \u2014 week of 2026-12-22",
-      "link": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?IN#week-2026-12-22",
-      "date": "2026-12-22T00:00:00",
-      "summary": "Indiana as of 2026-12-22: 79.7% no classification, 20.3% D0 (abnormally dry), 0.1% D1 (moderate drought). Any-dryness coverage (D0+) is down from 20.9% the week of 2026-12-08."
+      "title": "Indiana Drought Monitor \u2014 week of 2026-12-29",
+      "link": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?IN#week-2026-12-29",
+      "date": "2026-12-29T00:00:00",
+      "summary": "Indiana as of 2026-12-29: 79.7% no classification, 20.3% D0 (abnormally dry), 0.1% D1 (moderate drought). Any-dryness coverage (D0+) is little changed from 20.4% the week of 2026-12-15."
     }
   ],
   "label": "US Drought Monitor \u2014 Indiana",
   "area": "climate_drought",
   "site_url": "https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?IN",
   "cadence": "weekly",
-  "fetched_at": "2026-12-31T01:48:30.016650+00:00",
+  "fetched_at": "2027-01-01T01:58:19.335240+00:00",
   "description_unreliable": false
 }
